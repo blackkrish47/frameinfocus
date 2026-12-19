@@ -17,7 +17,7 @@
   <!-- Inter Font -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -26,15 +26,15 @@
       theme: {
         extend: {
           fontFamily: {
-            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+            sans: ['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
           },
           colors: {
             theater: {
-              bg: '#050505',
-              surface: '#0e0e0e',
-              hover: '#151515',
-              border: '#242424',
-              muted: '#9e9e9e',
+              bg: '#000000',
+              surface: '#0a0a0a',
+              hover: '#141414',
+              border: '#333333',
+              muted: '#d4d4d4',
             }
           }
         }
@@ -42,24 +42,39 @@
     }
   </script>
 
-  <!-- Camera Rack-Focus Opening Effect Styles -->
+  <!-- Crisp Typography & Zero-Residual-Blur Camera Rack-Focus Styles -->
   <style>
+    html, body {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+      font-feature-settings: "kern" 1, "liga" 1;
+      font-kerning: normal;
+      background-color: #000000;
+      color: #ffffff;
+    }
+
+    h1, h2, h3, h4, blockquote {
+      text-rendering: optimizeLegibility;
+      font-feature-settings: "kern" 1, "liga" 1;
+    }
+
     @keyframes rackFocusReveal {
       0% {
-        filter: blur(18px) brightness(0.75);
-        transform: scale(1.035);
+        filter: blur(16px) brightness(0.78);
+        transform: scale(1.03);
       }
       55% {
-        filter: blur(4px) brightness(0.95);
-        transform: scale(1.01);
+        filter: blur(3.5px) brightness(0.96);
+        transform: scale(1.008);
       }
-      78% {
-        filter: blur(1.5px) brightness(1);
-        transform: scale(1.003);
+      82% {
+        filter: blur(0.8px) brightness(1);
+        transform: scale(1.001);
       }
       100% {
-        filter: blur(0px) brightness(1);
-        transform: scale(1);
+        filter: none;
+        transform: none;
       }
     }
 
@@ -72,7 +87,7 @@
         opacity: 1;
         transform: scale(1.04);
       }
-      70% {
+      72% {
         opacity: 1;
         transform: scale(1);
       }
@@ -82,9 +97,21 @@
       }
     }
 
+    #focusStage {
+      filter: none;
+      transform: none;
+      will-change: auto;
+    }
+
     #focusStage.focus-running {
-      animation: rackFocusReveal 1.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      animation: rackFocusReveal 1.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
       will-change: filter, transform;
+    }
+
+    #focusStage.focus-locked {
+      filter: none !important;
+      transform: none !important;
+      will-change: auto !important;
     }
 
     #viewfinderHud {
@@ -93,7 +120,7 @@
     }
 
     #viewfinderHud.hud-active {
-      animation: bracketLock 1.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      animation: bracketLock 1.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
     }
   </style>
 
@@ -159,7 +186,7 @@
   }
   </script>
 </head>
-<body class="bg-[#050505] text-white font-sans antialiased selection:bg-white selection:text-[#050505] overflow-x-hidden">
+<body class="bg-black text-white font-sans antialiased selection:bg-white selection:text-black overflow-x-hidden">
 
   <!-- Camera Viewfinder HUD Overlay (plays on load & on Replay Focus) -->
   <div id="viewfinderHud" aria-hidden="true" class="fixed inset-0 z-[60] flex items-center justify-center p-6 sm:p-12">
@@ -205,7 +232,7 @@
   <!-- Wrapped Focus Stage -->
   <div id="focusStage" class="focus-running">
   <!-- 1) Sticky Navigation Header -->
-  <header class="sticky top-0 z-50 bg-[#050505]/90 backdrop-blur-md border-b border-[#242424]">
+  <header class="sticky top-0 z-50 bg-black/95 backdrop-blur-md border-b border-[#333333]">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between gap-4">
       <!-- Brand Logo Mark -->
       <a href="#top" class="flex items-center gap-3 group" aria-label="Frame In Focus Studios Home">
@@ -215,20 +242,20 @@
         <!-- Fallback inline SVG ONLY if logo.png fails to load in preview -->
         <svg class="hidden w-9 h-9 sm:w-10 sm:h-10 shrink-0 transition-transform duration-300 group-hover:scale-105" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Frame In Focus Clapperboard F Logo">
           <path d="M12 34 L100 12 L106 32 L18 54 Z" fill="#FFFFFF" />
-          <line x1="20" y1="36" x2="98" y2="17" stroke="#050505" stroke-width="2.5" stroke-dasharray="5 5" />
+          <line x1="20" y1="36" x2="98" y2="17" stroke="#000000" stroke-width="2.5" stroke-dasharray="5 5" />
           <rect x="14" y="54" width="22" height="54" rx="2" fill="#FFFFFF" />
-          <line x1="20" y1="60" x2="20" y2="102" stroke="#050505" stroke-width="2.5" stroke-dasharray="4 4" />
+          <line x1="20" y1="60" x2="20" y2="102" stroke="#000000" stroke-width="2.5" stroke-dasharray="4 4" />
           <rect x="34" y="54" width="44" height="20" rx="1" fill="#FFFFFF" />
-          <text x="24" y="99" fill="#050505" font-size="11" font-style="italic" font-weight="700" font-family="serif">in</text>
+          <text x="24" y="99" fill="#000000" font-size="11" font-style="italic" font-weight="700" font-family="serif">in</text>
         </svg>
         <div class="flex flex-col leading-none">
-          <span class="text-xs sm:text-sm font-bold tracking-[0.18em] uppercase text-white">Frame In Focus</span>
-          <span class="text-[9px] sm:text-[10px] tracking-[0.32em] uppercase text-[#9e9e9e] mt-1">Studios</span>
+          <span class="text-xs sm:text-sm font-extrabold tracking-[0.18em] uppercase text-white">Frame In Focus</span>
+          <span class="text-[9px] sm:text-[10px] font-medium tracking-[0.32em] uppercase text-[#d4d4d4] mt-1">Studios</span>
         </div>
       </a>
 
       <!-- Desktop Navigation Links -->
-      <nav class="hidden md:flex items-center gap-8 text-sm text-[#9e9e9e]" aria-label="Primary Navigation">
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-[#d4d4d4]" aria-label="Primary Navigation">
         <a href="#why-us" class="hover:text-white transition-colors">Why Us</a>
         <a href="#services" class="hover:text-white transition-colors">Services</a>
         <a href="#work" class="hover:text-white transition-colors">Work</a>
@@ -264,9 +291,9 @@
 
   <main id="top">
     <!-- 2) Centered Hero Section -->
-    <section class="relative border-b border-[#242424] py-20 sm:py-28 lg:py-32 overflow-hidden">
+    <section class="relative border-b border-[#333333] py-20 sm:py-28 lg:py-32 overflow-hidden">
       <!-- Subtle Theater Spotlight Gradient -->
-      <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(255,255,255,0.06)_0%,rgba(5,5,5,0)_60%)]"></div>
+      <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(255,255,255,0.07)_0%,rgba(0,0,0,0)_60%)]"></div>
 
       <div class="relative max-w-4xl mx-auto px-4 sm:px-6 text-center">
         <!-- Hero Logo (transparent white logo.png with inline SVG fallback if missing) -->
@@ -286,16 +313,16 @@
               <text x="100" y="81" fill="#FFFFFF" font-size="22" font-weight="800" letter-spacing="2" font-family="Inter, sans-serif">RAME</text>
               <text x="52" y="114" fill="#FFFFFF" font-size="29" font-weight="800" letter-spacing="2.5" font-family="Inter, sans-serif">OCUS</text>
             </svg>
-            <div class="flex items-center gap-3 w-48 sm:w-56">
-              <span class="h-px flex-1 bg-[#242424]"></span>
-              <span class="text-[10px] sm:text-[11px] tracking-[0.38em] uppercase text-[#9e9e9e]">Studios</span>
-              <span class="h-px flex-1 bg-[#242424]"></span>
-            </div>
-          </div>
-        </div>
-
-        <p class="text-[11px] sm:text-xs font-medium tracking-[0.28em] uppercase text-[#9e9e9e] mb-5">
+        <p class="text-xs font-semibold tracking-[0.28em] uppercase text-[#d4d4d4] mb-5">
           Bengaluru Film Production House
+        </p>
+
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-[-0.03em] leading-[1.06] text-white mb-6">
+          Stories Built for Brands.<br class="hidden sm:block" /> Crafted with Precision.
+        </h1>
+
+        <p class="text-base sm:text-lg font-normal text-[#d4d4d4] max-w-2xl mx-auto leading-relaxed mb-10">
+          High-impact AD films, Brand films, Corporate documentaries, B2B/B2C storytelling, and E-commerce platform videos—produced A&ndash;Z in-house.
         </p>
 
         <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.08] text-white mb-6">
@@ -324,7 +351,7 @@
         <!-- Subtle Replay Focus Button -->
         <div class="mt-8">
           <button id="replayFocusBtn" type="button"
-                  class="inline-flex items-center gap-2 text-[11px] font-mono tracking-[0.22em] uppercase text-[#9e9e9e] hover:text-white border border-[#242424] hover:border-[#4a4a4a] bg-[#0e0e0e]/80 px-4 py-2 rounded-full transition-all cursor-pointer">
+                  class="inline-flex items-center gap-2 text-[11px] font-mono font-medium tracking-[0.22em] uppercase text-[#d4d4d4] hover:text-white border border-[#333333] hover:border-white bg-[#0a0a0a] px-4 py-2 rounded-full transition-all cursor-pointer">
             <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
             </svg>
@@ -335,74 +362,74 @@
     </section>
 
     <!-- 3) Editorial Pull-Quote Banner -->
-    <section aria-label="Core Philosophy" class="border-b border-[#242424] bg-[#0e0e0e] py-16 sm:py-20">
+    <section aria-label="Core Philosophy" class="border-b border-[#333333] bg-[#0a0a0a] py-16 sm:py-20">
       <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center">
-        <p class="text-[11px] font-medium tracking-[0.28em] uppercase text-[#9e9e9e] mb-4">Our Belief</p>
-        <blockquote class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-white leading-tight mb-5">
+        <p class="text-xs font-semibold tracking-[0.28em] uppercase text-[#d4d4d4] mb-4">Our Belief</p>
+        <blockquote class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-[-0.025em] text-white leading-tight mb-5">
           &ldquo;Stories Are in Everyone&rsquo;s Blood.&rdquo;
         </blockquote>
-        <p class="text-sm sm:text-base text-[#9e9e9e] max-w-2xl mx-auto leading-relaxed">
-          People don&rsquo;t connect with loud sales pitches or forgettable ads&mdash;they connect with honest stories that earn trust and stay in memory.
+        <p class="text-sm sm:text-base text-[#d4d4d4] max-w-2xl mx-auto leading-relaxed">
+          Audiences ignore loud sales pitches. They remember honest stories that earn trust.
         </p>
       </div>
     </section>
 
     <!-- 4) Why Frame In Focus Section (All 5 Core Brand Points) -->
-    <section id="why-us" class="py-20 sm:py-24 border-b border-[#242424]">
+    <section id="why-us" class="py-20 sm:py-24 border-b border-[#333333]">
       <div class="max-w-6xl mx-auto px-4 sm:px-6">
         <div class="max-w-2xl mb-14">
-          <p class="text-[11px] font-medium tracking-[0.26em] uppercase text-[#9e9e9e] mb-3">Why Frame In Focus</p>
-          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-white mb-4">
+          <p class="text-xs font-semibold tracking-[0.26em] uppercase text-[#d4d4d4] mb-3">Why Frame In Focus</p>
+          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-[-0.025em] text-white mb-4">
             We Don&rsquo;t Just Shoot Videos.<br class="hidden sm:block" /> We Build Brand Trust.
           </h2>
-          <p class="text-[#9e9e9e] text-base leading-relaxed">
-            Most brands chase attention and forget credibility. Here is why forward-thinking businesses partner with Frame In Focus Studios.
+          <p class="text-[#d4d4d4] text-base leading-relaxed">
+            Most brands chase reach and forget credibility. Here is why serious brands choose Frame In Focus Studios.
           </p>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           <!-- Point 1: The Brand Trust Gap -->
-          <article class="bg-[#0e0e0e] border border-[#242424] rounded-xl p-7 hover:bg-[#161616] hover:border-[#444] transition-all duration-200">
-            <span class="inline-block text-[10px] font-mono tracking-[0.22em] uppercase text-[#9e9e9e] mb-3">01 &middot; The Brand Trust Gap</span>
-            <h3 class="text-lg font-semibold text-white mb-2.5">Why Most Brands Lose Customers</h3>
-            <p class="text-sm text-[#9e9e9e] leading-relaxed">
-              The real fault of most brands isn&rsquo;t a weak product&mdash;it&rsquo;s spending heavily on ads while failing to build genuine trust with their customers.
+          <article class="bg-[#0a0a0a] border border-[#333333] rounded-xl p-7 hover:bg-[#141414] hover:border-white/60 transition-all duration-200">
+            <span class="inline-block text-[11px] font-mono font-semibold tracking-[0.2em] uppercase text-[#d4d4d4] mb-3">01 &middot; The Brand Trust Gap</span>
+            <h3 class="text-lg font-bold text-white mb-2.5 tracking-tight">Brands Fail by Chasing Ads</h3>
+            <p class="text-sm text-[#d4d4d4] leading-relaxed">
+              The real fault isn&rsquo;t the product&mdash;it&rsquo;s spending on loud ads instead of building genuine trust with customers.
             </p>
           </article>
 
           <!-- Point 2: Why Frame In Focus -->
-          <article class="bg-[#0e0e0e] border border-[#242424] rounded-xl p-7 hover:bg-[#161616] hover:border-[#444] transition-all duration-200">
-            <span class="inline-block text-[10px] font-mono tracking-[0.22em] uppercase text-[#9e9e9e] mb-3">02 &middot; Why Frame In Focus</span>
-            <h3 class="text-lg font-semibold text-white mb-2.5">Trust-Building Stories Only</h3>
-            <p class="text-sm text-[#9e9e9e] leading-relaxed">
-              We don&rsquo;t churn out generic promo clips. Every film we produce is engineered to earn audience confidence and turn viewers into loyal buyers.
+          <article class="bg-[#0a0a0a] border border-[#333333] rounded-xl p-7 hover:bg-[#141414] hover:border-white/60 transition-all duration-200">
+            <span class="inline-block text-[11px] font-mono font-semibold tracking-[0.2em] uppercase text-[#d4d4d4] mb-3">02 &middot; Why Frame In Focus</span>
+            <h3 class="text-lg font-bold text-white mb-2.5 tracking-tight">Trust-Building Stories Only</h3>
+            <p class="text-sm text-[#d4d4d4] leading-relaxed">
+              We don&rsquo;t make filler promos. Every frame is engineered to earn customer confidence and drive long-term loyalty.
             </p>
           </article>
 
           <!-- Point 3: A-Z In-House Production -->
-          <article class="bg-[#0e0e0e] border border-[#242424] rounded-xl p-7 hover:bg-[#161616] hover:border-[#444] transition-all duration-200">
-            <span class="inline-block text-[10px] font-mono tracking-[0.22em] uppercase text-[#9e9e9e] mb-3">03 &middot; A&ndash;Z In-House</span>
-            <h3 class="text-lg font-semibold text-white mb-2.5">One Studio. Zero Headaches.</h3>
-            <p class="text-sm text-[#9e9e9e] leading-relaxed">
-              Stop juggling multiple production houses and vendors. Script, shoot, edit, color grade, sound design, and final delivery happen right under one roof.
+          <article class="bg-[#0a0a0a] border border-[#333333] rounded-xl p-7 hover:bg-[#141414] hover:border-white/60 transition-all duration-200">
+            <span class="inline-block text-[11px] font-mono font-semibold tracking-[0.2em] uppercase text-[#d4d4d4] mb-3">03 &middot; A&ndash;Z In-House</span>
+            <h3 class="text-lg font-bold text-white mb-2.5 tracking-tight">Stop Juggling Production Houses</h3>
+            <p class="text-sm text-[#d4d4d4] leading-relaxed">
+              No vendor headaches. Script, shoot, edit, color grade, sound, and final delivery happen A&ndash;Z under one roof.
             </p>
           </article>
 
           <!-- Point 4: We Are Storytellers -->
-          <article class="bg-[#0e0e0e] border border-[#242424] rounded-xl p-7 hover:bg-[#161616] hover:border-[#444] transition-all duration-200 md:col-span-1 lg:col-span-1">
-            <span class="inline-block text-[10px] font-mono tracking-[0.22em] uppercase text-[#9e9e9e] mb-3">04 &middot; Our Identity</span>
-            <h3 class="text-lg font-semibold text-white mb-2.5">We Are Storytellers</h3>
-            <p class="text-sm text-[#9e9e9e] leading-relaxed">
-              Cameras and lighting are just tools. At our core, we are storytellers obsessed with pacing, emotion, and human truth in every single frame.
+          <article class="bg-[#0a0a0a] border border-[#333333] rounded-xl p-7 hover:bg-[#141414] hover:border-white/60 transition-all duration-200 md:col-span-1 lg:col-span-1">
+            <span class="inline-block text-[11px] font-mono font-semibold tracking-[0.2em] uppercase text-[#d4d4d4] mb-3">04 &middot; Our Identity</span>
+            <h3 class="text-lg font-bold text-white mb-2.5 tracking-tight">We Are Storytellers</h3>
+            <p class="text-sm text-[#d4d4d4] leading-relaxed">
+              Gear is just the tool. We are storytellers obsessed with pacing, emotion, and human truth in every cut.
             </p>
           </article>
 
           <!-- Point 5: Stories Are in Everyone's Blood -->
-          <article class="bg-[#0e0e0e] border border-[#242424] rounded-xl p-7 hover:bg-[#161616] hover:border-[#444] transition-all duration-200 md:col-span-2 lg:col-span-2 flex flex-col justify-center">
-            <span class="inline-block text-[10px] font-mono tracking-[0.22em] uppercase text-[#9e9e9e] mb-3">05 &middot; Human Connection</span>
-            <h3 class="text-xl sm:text-2xl font-semibold text-white mb-2.5">Stories Are in Everyone&rsquo;s Blood</h3>
-            <p class="text-sm sm:text-base text-[#9e9e9e] leading-relaxed max-w-2xl">
-              From childhood memories to the brands we swear by, storytelling is wired into how people think, feel, and decide. When your brand tells an honest story, loyalty follows naturally.
+          <article class="bg-[#0a0a0a] border border-[#333333] rounded-xl p-7 hover:bg-[#141414] hover:border-white/60 transition-all duration-200 md:col-span-2 lg:col-span-2 flex flex-col justify-center">
+            <span class="inline-block text-[11px] font-mono font-semibold tracking-[0.2em] uppercase text-[#d4d4d4] mb-3">05 &middot; Human Connection</span>
+            <h3 class="text-xl sm:text-2xl font-bold text-white mb-2.5 tracking-tight">&ldquo;Stories Are in Everyone&rsquo;s Blood.&rdquo;</h3>
+            <p class="text-sm sm:text-base text-[#d4d4d4] leading-relaxed max-w-2xl">
+              Storytelling is wired into how people think, feel, and buy. When your brand tells an honest story, trust follows naturally.
             </p>
           </article>
         </div>
@@ -410,55 +437,55 @@
     </section>
 
     <!-- 5) Services Section (All 7 Core Services) -->
-    <section id="services" class="py-20 sm:py-24 border-b border-[#242424]">
+    <section id="services" class="py-20 sm:py-24 border-b border-[#333333]">
       <div class="max-w-6xl mx-auto px-4 sm:px-6">
         <div class="max-w-2xl mb-14">
-          <p class="text-[11px] font-medium tracking-[0.26em] uppercase text-[#9e9e9e] mb-3">Capabilities</p>
-          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-white mb-3">What We Produce</h2>
-          <p class="text-[#9e9e9e] text-base">
+          <p class="text-xs font-semibold tracking-[0.26em] uppercase text-[#d4d4d4] mb-3">Capabilities</p>
+          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-[-0.025em] text-white mb-3">What We Produce</h2>
+          <p class="text-[#d4d4d4] text-base">
             End-to-end A&ndash;Z production tailored for consumer brands, growing startups, e-commerce sellers, and enterprises.
           </p>
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          <article class="bg-[#0e0e0e] border border-[#242424] rounded-xl p-7 hover:bg-[#161616] hover:border-[#444] transition-all duration-200">
-            <span class="block text-xs font-mono tracking-[0.2em] text-[#9e9e9e] mb-3">01</span>
-            <h3 class="text-xl font-semibold text-white mb-2">AD Films</h3>
-            <p class="text-sm text-[#9e9e9e] leading-relaxed">High-recall commercial ads built for television, digital campaigns, YouTube, and social media launches.</p>
+          <article class="bg-[#0a0a0a] border border-[#333333] rounded-xl p-7 hover:bg-[#141414] hover:border-white/60 transition-all duration-200">
+            <span class="block text-xs font-mono font-semibold tracking-[0.2em] text-[#d4d4d4] mb-3">01</span>
+            <h3 class="text-xl font-bold text-white mb-2 tracking-tight">AD Films</h3>
+            <p class="text-sm text-[#d4d4d4] leading-relaxed">High-recall commercial ads built for television, digital campaigns, YouTube, and social media launches.</p>
           </article>
-          <article class="bg-[#0e0e0e] border border-[#242424] rounded-xl p-7 hover:bg-[#161616] hover:border-[#444] transition-all duration-200">
-            <span class="block text-xs font-mono tracking-[0.2em] text-[#9e9e9e] mb-3">02</span>
-            <h3 class="text-xl font-semibold text-white mb-2">Brand Films</h3>
-            <p class="text-sm text-[#9e9e9e] leading-relaxed">Cinematic storytelling that defines your brand&rsquo;s voice, emotion, and identity for long-term audience trust.</p>
+          <article class="bg-[#0a0a0a] border border-[#333333] rounded-xl p-7 hover:bg-[#141414] hover:border-white/60 transition-all duration-200">
+            <span class="block text-xs font-mono font-semibold tracking-[0.2em] text-[#d4d4d4] mb-3">02</span>
+            <h3 class="text-xl font-bold text-white mb-2 tracking-tight">Brand Films</h3>
+            <p class="text-sm text-[#d4d4d4] leading-relaxed">Cinematic storytelling that defines your brand&rsquo;s voice, emotion, and identity for long-term audience trust.</p>
           </article>
-          <article class="bg-[#0e0e0e] border border-[#242424] rounded-xl p-7 hover:bg-[#161616] hover:border-[#444] transition-all duration-200">
-            <span class="block text-xs font-mono tracking-[0.2em] text-[#9e9e9e] mb-3">03</span>
-            <h3 class="text-xl font-semibold text-white mb-2">Corporate Films</h3>
-            <p class="text-sm text-[#9e9e9e] leading-relaxed">Sharp, professional films for investor decks, trade shows, annual meets, and internal communications.</p>
+          <article class="bg-[#0a0a0a] border border-[#333333] rounded-xl p-7 hover:bg-[#141414] hover:border-white/60 transition-all duration-200">
+            <span class="block text-xs font-mono font-semibold tracking-[0.2em] text-[#d4d4d4] mb-3">03</span>
+            <h3 class="text-xl font-bold text-white mb-2 tracking-tight">Corporate Films</h3>
+            <p class="text-sm text-[#d4d4d4] leading-relaxed">Sharp, professional films for investor decks, trade shows, annual meets, and internal communications.</p>
           </article>
-          <article class="bg-[#0e0e0e] border border-[#242424] rounded-xl p-7 hover:bg-[#161616] hover:border-[#444] transition-all duration-200">
-            <span class="block text-xs font-mono tracking-[0.2em] text-[#9e9e9e] mb-3">04</span>
-            <h3 class="text-xl font-semibold text-white mb-2">Documentaries</h3>
-            <p class="text-sm text-[#9e9e9e] leading-relaxed">Authentic, research-driven documentary filmmaking capturing real people, impact, and culture.</p>
+          <article class="bg-[#0a0a0a] border border-[#333333] rounded-xl p-7 hover:bg-[#141414] hover:border-white/60 transition-all duration-200">
+            <span class="block text-xs font-mono font-semibold tracking-[0.2em] text-[#d4d4d4] mb-3">04</span>
+            <h3 class="text-xl font-bold text-white mb-2 tracking-tight">Documentaries</h3>
+            <p class="text-sm text-[#d4d4d4] leading-relaxed">Authentic, research-driven documentary filmmaking capturing real people, impact, and culture.</p>
           </article>
-          <article class="bg-[#0e0e0e] border border-[#242424] rounded-xl p-7 hover:bg-[#161616] hover:border-[#444] transition-all duration-200">
-            <span class="block text-xs font-mono tracking-[0.2em] text-[#9e9e9e] mb-3">05</span>
-            <h3 class="text-xl font-semibold text-white mb-2">Company Documentaries</h3>
-            <p class="text-sm text-[#9e9e9e] leading-relaxed">Deep-dive films showcasing your founding story, manufacturing floors, leadership, and team culture.</p>
+          <article class="bg-[#0a0a0a] border border-[#333333] rounded-xl p-7 hover:bg-[#141414] hover:border-white/60 transition-all duration-200">
+            <span class="block text-xs font-mono font-semibold tracking-[0.2em] text-[#d4d4d4] mb-3">05</span>
+            <h3 class="text-xl font-bold text-white mb-2 tracking-tight">Company Documentaries</h3>
+            <p class="text-sm text-[#d4d4d4] leading-relaxed">Deep-dive films showcasing your founding story, manufacturing floors, leadership, and team culture.</p>
           </article>
-          <article class="bg-[#0e0e0e] border border-[#242424] rounded-xl p-7 hover:bg-[#161616] hover:border-[#444] transition-all duration-200">
-            <span class="block text-xs font-mono tracking-[0.2em] text-[#9e9e9e] mb-3">06</span>
-            <h3 class="text-xl font-semibold text-white mb-2">B2B / B2C Films</h3>
-            <p class="text-sm text-[#9e9e9e] leading-relaxed">Conversion-focused explainer, testimonial, and campaign films designed for both enterprise buyers and consumers.</p>
+          <article class="bg-[#0a0a0a] border border-[#333333] rounded-xl p-7 hover:bg-[#141414] hover:border-white/60 transition-all duration-200">
+            <span class="block text-xs font-mono font-semibold tracking-[0.2em] text-[#d4d4d4] mb-3">06</span>
+            <h3 class="text-xl font-bold text-white mb-2 tracking-tight">B2B / B2C Films</h3>
+            <p class="text-sm text-[#d4d4d4] leading-relaxed">Conversion-focused explainer, testimonial, and campaign films designed for both enterprise buyers and consumers.</p>
           </article>
-          <article class="bg-[#0e0e0e] border border-[#242424] rounded-xl p-7 hover:bg-[#161616] hover:border-[#444] transition-all duration-200 sm:col-span-2 lg:col-span-3">
+          <article class="bg-[#0a0a0a] border border-[#333333] rounded-xl p-7 hover:bg-[#141414] hover:border-white/60 transition-all duration-200 sm:col-span-2 lg:col-span-3">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div>
-                <span class="block text-xs font-mono tracking-[0.2em] text-[#9e9e9e] mb-2">07</span>
-                <h3 class="text-xl font-semibold text-white mb-1.5">E-Commerce Platform Films</h3>
-                <p class="text-sm text-[#9e9e9e] leading-relaxed max-w-2xl">Clean, crisp product demo and lifestyle videos optimized for Amazon, Flipkart, Meesho, Shopify, and D2C storefronts.</p>
+                <span class="block text-xs font-mono font-semibold tracking-[0.2em] text-[#d4d4d4] mb-2">07</span>
+                <h3 class="text-xl font-bold text-white mb-1.5 tracking-tight">E-Commerce Platform Films</h3>
+                <p class="text-sm text-[#d4d4d4] leading-relaxed max-w-2xl">Clean, crisp product demo and lifestyle videos optimized for Amazon, Flipkart, Meesho, Shopify, and D2C storefronts.</p>
               </div>
-              <a href="#contact" class="shrink-0 inline-flex items-center justify-center px-5 py-2.5 border border-[#3a3a3a] rounded-lg text-xs font-semibold tracking-wide text-white hover:border-white hover:bg-[#0e0e0e] transition-colors">
+              <a href="#contact" class="shrink-0 inline-flex items-center justify-center px-5 py-2.5 border border-[#444444] rounded-lg text-xs font-semibold tracking-wide text-white hover:border-white hover:bg-[#141414] transition-colors">
                 Discuss a Shoot
               </a>
             </div>
@@ -744,20 +771,34 @@
 
   <!-- Interactive Scripts -->
   <script>
-    // Camera Rack-Focus Opening Effect
+    // Camera Rack-Focus Opening Effect (with zero residual blur lock)
     const focusStage = document.getElementById('focusStage');
     const viewfinderHud = document.getElementById('viewfinderHud');
     const afStatusText = document.getElementById('afStatusText');
     const focusRingDot = document.getElementById('focusRingDot');
     const replayFocusBtn = document.getElementById('replayFocusBtn');
     let afTimer = null;
+    let lockTimer = null;
+
+    function lockSharpText() {
+      if (!focusStage) return;
+      focusStage.classList.remove('focus-running');
+      focusStage.classList.add('focus-locked');
+      focusStage.style.filter = 'none';
+      focusStage.style.transform = 'none';
+      focusStage.style.willChange = 'auto';
+    }
 
     function runRackFocus() {
       if (!focusStage || !viewfinderHud || !afStatusText) return;
       if (afTimer) clearTimeout(afTimer);
+      if (lockTimer) clearTimeout(lockTimer);
 
-      // Reset classes to re-trigger animations cleanly
-      focusStage.classList.remove('focus-running');
+      // Reset inline & class states to re-trigger animations cleanly
+      focusStage.classList.remove('focus-running', 'focus-locked');
+      focusStage.style.filter = '';
+      focusStage.style.transform = '';
+      focusStage.style.willChange = 'filter, transform';
       viewfinderHud.classList.remove('hud-active');
       afStatusText.textContent = 'AF SEARCHING...';
       if (focusRingDot) {
@@ -779,7 +820,18 @@
           focusRingDot.classList.remove('border-white/60');
           focusRingDot.classList.add('border-white', 'scale-75');
         }
-      }, 1050);
+      }, 1000);
+
+      // Explicitly remove GPU filter/transform layer after animation finishes for native pixel sharpness
+      lockTimer = setTimeout(lockSharpText, 1450);
+    }
+
+    if (focusStage) {
+      focusStage.addEventListener('animationend', (e) => {
+        if (e.animationName === 'rackFocusReveal') {
+          lockSharpText();
+        }
+      });
     }
 
     window.addEventListener('DOMContentLoaded', runRackFocus);
