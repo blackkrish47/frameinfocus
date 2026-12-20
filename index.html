@@ -3,128 +3,27 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Frame In Focus Studios | Commercial, Brand & Corporate Film Production in Bengaluru</title>
-  <meta name="description" content="Frame In Focus Studios is a Bengaluru-based production house crafting AD films, Brand films, Corporate films, Documentaries, Company documentaries, B2B/B2C films, and E-commerce platform films." />
+  <title>Frame In Focus Studios | Commercial, Brand &amp; Corporate Film Production in Bengaluru</title>
+  <meta name="description" content="Frame In Focus Studios is a Bengaluru-based A–Z in-house production house crafting trust-building AD films, Brand films, Corporate films, Documentaries, Company documentaries, B2B/B2C films, and E-commerce platform films." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://frameinfocusstudios.com/" />
 
-  <!-- Open Graph / Social Preview -->
+  <!-- Open Graph / WhatsApp Preview -->
   <meta property="og:title" content="Frame In Focus Studios | Film Production House, Bengaluru" />
-  <meta property="og:description" content="AD films, Brand films, Corporate films, Documentaries, Company documentaries, B2B/B2C films & E-commerce platform films." />
+  <meta property="og:description" content="Stories Are in Everyone's Blood. A–Z in-house AD films, Brand films, Corporate films, Documentaries, B2B/B2C &amp; E-commerce platform films." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://frameinfocusstudios.com/" />
-
-  <!-- Inter Font -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <meta property="og:image" content="https://frameinfocusstudios.com/logo.png" />
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
-          },
-          colors: {
-            theater: {
-              bg: '#000000',
-              surface: '#0a0a0a',
-              hover: '#141414',
-              border: '#333333',
-              muted: '#d4d4d4',
-            }
-          }
-        }
-      }
-    }
-  </script>
 
-  <!-- Crisp Typography & Zero-Residual-Blur Camera Rack-Focus Styles -->
-  <style>
-    html, body {
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-      text-rendering: optimizeLegibility;
-      font-feature-settings: "kern" 1, "liga" 1;
-      font-kerning: normal;
-      background-color: #000000;
-      color: #ffffff;
-    }
+  <!-- Inter & JetBrains Mono Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
 
-    h1, h2, h3, h4, blockquote {
-      text-rendering: optimizeLegibility;
-      font-feature-settings: "kern" 1, "liga" 1;
-    }
-
-    @keyframes rackFocusReveal {
-      0% {
-        filter: blur(16px) brightness(0.78);
-        transform: scale(1.03);
-      }
-      55% {
-        filter: blur(3.5px) brightness(0.96);
-        transform: scale(1.008);
-      }
-      82% {
-        filter: blur(0.8px) brightness(1);
-        transform: scale(1.001);
-      }
-      100% {
-        filter: none;
-        transform: none;
-      }
-    }
-
-    @keyframes bracketLock {
-      0% {
-        opacity: 0;
-        transform: scale(1.08);
-      }
-      20% {
-        opacity: 1;
-        transform: scale(1.04);
-      }
-      72% {
-        opacity: 1;
-        transform: scale(1);
-      }
-      100% {
-        opacity: 0;
-        transform: scale(1);
-      }
-    }
-
-    #focusStage {
-      filter: none;
-      transform: none;
-      will-change: auto;
-    }
-
-    #focusStage.focus-running {
-      animation: rackFocusReveal 1.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-      will-change: filter, transform;
-    }
-
-    #focusStage.focus-locked {
-      filter: none !important;
-      transform: none !important;
-      will-change: auto !important;
-    }
-
-    #viewfinderHud {
-      pointer-events: none;
-      opacity: 0;
-    }
-
-    #viewfinderHud.hud-active {
-      animation: bracketLock 1.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-    }
-  </style>
-
-  <!-- Structured Data: LocalBusiness, Organization, Service & VideoObject -->
+  <!-- Structured Data: LocalBusiness, Organization, OfferCatalog (All 7 Services) & VideoObject -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -175,8 +74,8 @@
         "@type": "VideoObject",
         "name": "Frame In Focus Studios — Showreel",
         "description": "Selected commercial, brand, corporate, and documentary film work by Frame In Focus Studios in Bengaluru.",
-        "thumbnailUrl": "https://frameinfocusstudios.com/showreel-thumb.jpg",
-        "uploadDate": "2026-12-19",
+        "thumbnailUrl": "https://placehold.co/1280x720/0e0e0e/ffffff?text=Frame+In+Focus+Showreel",
+        "uploadDate": "2026-12-20",
         "contentUrl": "https://www.instagram.com/frameinfocus_studios/",
         "publisher": {
           "@id": "https://frameinfocusstudios.com/#organization"
@@ -185,712 +84,1068 @@
     ]
   }
   </script>
+
+  <style>
+    :root {
+      --bg: #000000;
+      --surface: #050505;
+      --surface-card: #0e0e0e;
+      --border: #333333;
+      --text: #ffffff;
+      --muted: #d4d4d4;
+    }
+
+    html, body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      font-feature-settings: "kern" 1, "liga" 1;
+      overflow-x: hidden;
+    }
+
+    .font-script-mono {
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    /* 1. Top Slim White Scroll Progress Bar */
+    #scrollProgressBar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 2px;
+      width: 0%;
+      background-color: #ffffff;
+      z-index: 95;
+      pointer-events: none;
+    }
+
+    /* 2. Camera Rack-Focus Opening Effect */
+    @keyframes rackFocusIn {
+      0% {
+        filter: blur(18px);
+        transform: scale(1.045);
+        opacity: 0.78;
+      }
+      50% {
+        filter: blur(4px);
+        transform: scale(1.01);
+        opacity: 0.94;
+      }
+      100% {
+        filter: blur(0px);
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+
+    #focusStage.focus-running {
+      animation: rackFocusIn 1.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      will-change: filter, transform, opacity;
+    }
+
+    /* Explicit reset after rack-focus locks so ZERO residual blur remains */
+    #focusStage.focus-locked {
+      filter: none;
+      transform: none;
+      opacity: 1;
+      will-change: auto;
+    }
+
+    /* Viewfinder HUD Overlay */
+    #viewfinderHud {
+      position: fixed;
+      inset: 0;
+      z-index: 90;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.35s ease;
+    }
+    #viewfinderHud.hud-active {
+      opacity: 1;
+    }
+    .vf-bracket {
+      position: absolute;
+      width: 34px;
+      height: 34px;
+      border-color: rgba(255, 255, 255, 0.92);
+    }
+    .vf-tl { top: 24px; left: 24px; border-top: 2px solid; border-left: 2px solid; }
+    .vf-tr { top: 24px; right: 24px; border-top: 2px solid; border-right: 2px solid; }
+    .vf-bl { bottom: 24px; left: 24px; border-bottom: 2px solid; border-left: 2px solid; }
+    .vf-br { bottom: 24px; right: 24px; border-bottom: 2px solid; border-right: 2px solid; }
+
+    /* 3. Screenplay Script Typing Effect (Zero Layout Shift Ghost Wrapper) */
+    .script-type-shell {
+      position: relative;
+      display: inline-block;
+      width: 100%;
+    }
+    .script-type-ghost {
+      visibility: hidden;
+      pointer-events: none;
+      user-select: none;
+      display: block;
+    }
+    .script-type-active {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      display: block;
+    }
+    .script-cursor {
+      display: inline-block;
+      width: 2px;
+      height: 0.92em;
+      background-color: #ffffff;
+      margin-left: 3px;
+      vertical-align: -0.08em;
+      opacity: 1;
+      transition: opacity 0.45s ease;
+    }
+    .script-cursor.is-blinking {
+      animation: cursorBlink 0.72s step-end infinite;
+    }
+    .script-cursor.is-done {
+      animation: none;
+      opacity: 0;
+    }
+    @keyframes cursorBlink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+
+    /* 4. Subtle Staggered Card Reveal */
+    .reveal-item {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal-item.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* 5. Continuous Film-Strip Marquee Ticker (Pauses on Hover) */
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marqueeScroll 42s linear infinite;
+    }
+    .marquee-wrapper:hover .marquee-track {
+      animation-play-state: paused;
+    }
+
+    /* 6. Tactile Corner-Bracket Hover Snaps on Cards */
+    .action-card {
+      position: relative;
+      transition: border-color 0.25s ease, transform 0.25s ease, background-color 0.25s ease;
+    }
+    .action-card::before,
+    .action-card::after {
+      content: "";
+      position: absolute;
+      width: 12px;
+      height: 12px;
+      border-color: #ffffff;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+    }
+    .action-card::before {
+      top: -1px;
+      left: -1px;
+      border-top: 2px solid #ffffff;
+      border-left: 2px solid #ffffff;
+      transform: translate(4px, 4px);
+    }
+    .action-card::after {
+      bottom: -1px;
+      right: -1px;
+      border-bottom: 2px solid #ffffff;
+      border-right: 2px solid #ffffff;
+      transform: translate(-4px, -4px);
+    }
+    .action-card:hover {
+      border-color: #ffffff;
+      transform: translateY(-2px);
+    }
+    .action-card:hover::before,
+    .action-card:hover::after {
+      opacity: 1;
+      transform: translate(0, 0);
+    }
+
+    /* Full prefers-reduced-motion support */
+    @media (prefers-reduced-motion: reduce) {
+      #focusStage.focus-running {
+        animation: none !important;
+        filter: none !important;
+        transform: none !important;
+        opacity: 1 !important;
+      }
+      .marquee-track {
+        animation: none !important;
+      }
+      .script-cursor {
+        display: none !important;
+      }
+      .reveal-item {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
 </head>
-<body class="bg-black text-white font-sans antialiased selection:bg-white selection:text-black overflow-x-hidden">
+<body class="bg-black text-white selection:bg-white selection:text-black">
 
-  <!-- Camera Viewfinder HUD Overlay (plays on load & on Replay Focus) -->
-  <div id="viewfinderHud" aria-hidden="true" class="fixed inset-0 z-[60] flex items-center justify-center p-6 sm:p-12">
-    <div class="relative w-full h-full max-w-6xl max-h-[84vh]">
-      <!-- Top-Left Corner Bracket -->
-      <span class="absolute top-0 left-0 w-7 h-7 sm:w-10 sm:h-10 border-t-2 border-l-2 border-white/80 rounded-tl-sm"></span>
-      <!-- Top-Right Corner Bracket -->
-      <span class="absolute top-0 right-0 w-7 h-7 sm:w-10 sm:h-10 border-t-2 border-r-2 border-white/80 rounded-tr-sm"></span>
-      <!-- Bottom-Left Corner Bracket -->
-      <span class="absolute bottom-0 left-0 w-7 h-7 sm:w-10 sm:h-10 border-b-2 border-l-2 border-white/80 rounded-bl-sm"></span>
-      <!-- Bottom-Right Corner Bracket -->
-      <span class="absolute bottom-0 right-0 w-7 h-7 sm:w-10 sm:h-10 border-b-2 border-r-2 border-white/80 rounded-br-sm"></span>
+  <!-- Slim Top Scroll Progress Bar -->
+  <div id="scrollProgressBar" aria-hidden="true"></div>
 
-      <!-- Top Viewfinder Meta -->
-      <div class="absolute top-3 left-3 sm:top-4 sm:left-4 flex items-center gap-2 text-[10px] sm:text-xs font-mono tracking-[0.22em] text-white/80">
-        <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span>
-        <span>REC</span>
-        <span class="text-white/40">|</span>
-        <span>24 FPS</span>
+  <!-- Camera Viewfinder HUD Overlay (Rack-Focus Intro & Replay) -->
+  <div id="viewfinderHud" aria-hidden="true">
+    <div class="vf-bracket vf-tl"></div>
+    <div class="vf-bracket vf-tr"></div>
+    <div class="vf-bracket vf-bl"></div>
+    <div class="vf-bracket vf-br"></div>
+    <!-- Subtle Center Crosshair -->
+    <div class="absolute inset-0 flex items-center justify-center">
+      <div class="relative w-12 h-12 opacity-65">
+        <div class="absolute top-1/2 left-0 right-0 h-px bg-white -translate-y-1/2"></div>
+        <div class="absolute left-1/2 top-0 bottom-0 w-px bg-white -translate-x-1/2"></div>
       </div>
+    </div>
+    <!-- Focus Status Lock Indicator -->
+    <div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex items-center gap-2.5 bg-black/90 border border-[#333333] px-4 py-1.5 rounded-full">
+      <span id="focusDot" class="w-2 h-2 rounded-full bg-white animate-pulse"></span>
+      <span id="focusStatusText" class="font-script-mono text-[11px] font-semibold tracking-[0.22em] uppercase text-white">AF SEARCHING...</span>
+    </div>
+  </div>
 
-      <!-- AF Status Label -->
-      <div class="absolute top-3 right-3 sm:top-4 sm:right-4 text-[10px] sm:text-xs font-mono tracking-[0.22em] uppercase text-white/90 bg-black/50 backdrop-blur-sm border border-white/20 px-2.5 py-1 rounded">
-        <span id="afStatusText">AF SEARCHING...</span>
+  <!-- Main Focus Stage -->
+  <div id="focusStage" class="focus-locked">
+
+    <!-- Sticky Header -->
+    <header class="sticky top-0 z-50 bg-black/95 backdrop-blur-md border-b border-[#333333]">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+        <a href="#top" class="flex items-center gap-3 shrink-0" aria-label="Frame In Focus Studios Home">
+          <!-- Transparent White Logo Slot (NO inversion or blend modes) -->
+          <img
+            src="logo.png"
+            alt="Frame In Focus Studios Logo"
+            class="h-10 w-auto object-contain"
+            onerror="this.style.display='none'; document.getElementById('headerSvgFallback').style.display='flex';"
+          />
+          <div id="headerSvgFallback" style="display:none;" class="items-center gap-2.5">
+            <svg width="34" height="34" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="6" y="10" width="52" height="12" rx="1.5" fill="#FFFFFF" transform="rotate(-7 6 10)"/>
+              <path d="M8 24H30V33H17V54H8V24Z" fill="#FFFFFF"/>
+              <rect x="11" y="28" width="2.5" height="3" fill="#000000"/>
+              <rect x="11" y="34" width="2.5" height="3" fill="#000000"/>
+              <rect x="11" y="40" width="2.5" height="3" fill="#000000"/>
+              <rect x="11" y="46" width="2.5" height="3" fill="#000000"/>
+              <text x="33" y="42" fill="#FFFFFF" font-family="Inter, sans-serif" font-weight="900" font-size="13" letter-spacing="1">RAME</text>
+              <text x="20" y="54" fill="#FFFFFF" font-family="Inter, sans-serif" font-weight="900" font-size="13" letter-spacing="1">OCUS</text>
+            </svg>
+          </div>
+          <span class="hidden sm:inline text-xs font-bold tracking-[0.2em] uppercase text-white">Frame In Focus</span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-[#d4d4d4]" aria-label="Primary">
+          <a href="#why-us" class="hover:text-white transition-colors">Why Us</a>
+          <a href="#services" class="hover:text-white transition-colors">Services</a>
+          <a href="#work" class="hover:text-white transition-colors">Selected Work</a>
+          <a href="#process" class="hover:text-white transition-colors">Process</a>
+          <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+        </nav>
+
+        <a
+          href="https://wa.me/919964459181?text=Hi%20Frame%20In%20Focus%20Studios%2C%20I%27d%20like%20to%20discuss%20a%20film%20project."
+          target="_blank"
+          rel="noopener"
+          class="px-4 py-2 bg-white text-black text-xs sm:text-sm font-bold tracking-wide rounded-md hover:bg-[#e5e5e5] transition-colors shrink-0"
+        >
+          Book a Shoot
+        </a>
       </div>
+    </header>
 
-      <!-- Faint Center Crosshair -->
-      <div class="absolute inset-0 flex items-center justify-center">
-        <div class="relative w-12 h-12 sm:w-14 sm:h-14 flex items-center justify-center">
-          <span class="absolute w-full h-px bg-white/35"></span>
-          <span class="absolute h-full w-px bg-white/35"></span>
-          <span id="focusRingDot" class="w-4 h-4 rounded-full border border-white/60 transition-transform duration-300"></span>
+    <main id="top">
+
+      <!-- 1) Hero Section -->
+      <section class="border-b border-[#333333] bg-black pt-16 pb-20 sm:pt-24 sm:pb-28">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center">
+          <!-- Hero Transparent White Logo Slot (NO inversion or blend modes) -->
+          <div class="flex justify-center mb-8">
+            <img
+              src="logo.png"
+              alt="Frame In Focus Studios Logo"
+              class="w-56 sm:w-72 h-auto object-contain"
+              onerror="this.style.display='none'; document.getElementById('heroSvgFallback').style.display='block';"
+            />
+            <div id="heroSvgFallback" style="display:none;" class="mx-auto">
+              <svg width="230" height="145" viewBox="0 0 260 165" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Frame In Focus Studios">
+                <path d="M22 46L205 14C211 13 216 17 217 23L221 44L25 65L22 46Z" fill="#FFFFFF"/>
+                <rect x="30" y="45" width="7" height="4" transform="rotate(-10 30 45)" fill="#000000"/>
+                <rect x="46" y="42" width="7" height="4" transform="rotate(-10 46 42)" fill="#000000"/>
+                <rect x="62" y="39" width="7" height="4" transform="rotate(-10 62 39)" fill="#000000"/>
+                <rect x="78" y="36" width="7" height="4" transform="rotate(-10 78 36)" fill="#000000"/>
+                <rect x="94" y="33" width="7" height="4" transform="rotate(-10 94 33)" fill="#000000"/>
+                <rect x="110" y="30" width="7" height="4" transform="rotate(-10 110 30)" fill="#000000"/>
+                <rect x="126" y="27" width="7" height="4" transform="rotate(-10 126 27)" fill="#000000"/>
+                <rect x="142" y="24" width="7" height="4" transform="rotate(-10 142 24)" fill="#000000"/>
+                <rect x="158" y="21" width="7" height="4" transform="rotate(-10 158 21)" fill="#000000"/>
+                <rect x="174" y="18" width="7" height="4" transform="rotate(-10 174 18)" fill="#000000"/>
+                <rect x="190" y="15" width="7" height="4" transform="rotate(-10 190 15)" fill="#000000"/>
+                <path d="M24 68H96V95H50V125H24V68Z" fill="#FFFFFF"/>
+                <rect x="28" y="74" width="4" height="5" fill="#000000"/>
+                <rect x="28" y="84" width="4" height="5" fill="#000000"/>
+                <rect x="28" y="94" width="4" height="5" fill="#000000"/>
+                <rect x="28" y="104" width="4" height="5" fill="#000000"/>
+                <rect x="28" y="114" width="4" height="5" fill="#000000"/>
+                <text x="103" y="93" fill="#FFFFFF" font-family="Inter, sans-serif" font-weight="900" font-size="33" letter-spacing="2">RAME</text>
+                <text x="36" y="119" fill="#000000" font-family="Inter, sans-serif" font-style="italic" font-weight="800" font-size="13">in</text>
+                <text x="56" y="125" fill="#FFFFFF" font-family="Inter, sans-serif" font-weight="900" font-size="35" letter-spacing="2.5">OCUS</text>
+                <line x1="28" y1="146" x2="72" y2="146" stroke="#757575" stroke-width="1.5"/>
+                <text x="130" y="151" text-anchor="middle" fill="#FFFFFF" font-family="Inter, sans-serif" font-weight="500" font-size="16" letter-spacing="8">STUDIOS</text>
+                <line x1="188" y1="146" x2="232" y2="146" stroke="#757575" stroke-width="1.5"/>
+              </svg>
+            </div>
+          </div>
+
+          <p class="font-script-mono text-xs font-semibold tracking-[0.26em] uppercase text-[#d4d4d4] mb-4">
+            Bengaluru &middot; A&ndash;Z In-House Film Production House
+          </p>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-[-0.03em] leading-[1.08] text-white mb-6">
+            Stories Built for Brands.<br />Crafted to Earn Trust.
+          </h1>
+
+          <p class="text-base sm:text-lg text-[#d4d4d4] max-w-2xl mx-auto leading-relaxed mb-9">
+            We are storytellers helping ambitious brands stop shouting ads and start building lasting customer trust&mdash;under one A&ndash;Z in-house roof.
+          </p>
+
+          <div class="flex flex-wrap items-center justify-center gap-3.5">
+            <a
+              href="#contact"
+              class="px-7 py-3.5 bg-white text-black text-sm font-bold tracking-wide rounded-md hover:bg-[#e5e5e5] transition-colors"
+            >
+              Start a Project
+            </a>
+            <a
+              href="https://www.instagram.com/frameinfocus_studios/"
+              target="_blank"
+              rel="noopener"
+              class="px-7 py-3.5 bg-transparent border border-[#555555] text-white text-sm font-semibold tracking-wide rounded-md hover:border-white hover:bg-[#0e0e0e] transition-colors"
+            >
+              View Work on Instagram
+            </a>
+            <button
+              type="button"
+              id="replayFocusBtn"
+              class="px-5 py-3.5 bg-[#0e0e0e] border border-[#333333] text-[#d4d4d4] text-xs font-semibold tracking-[0.16em] uppercase rounded-md hover:border-white hover:text-white transition-colors"
+            >
+              Replay Focus
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2) Editorial Pull-Quote Banner (Screenplay Script Typing Effect) -->
+      <section aria-label="Core Philosophy" class="border-b border-[#333333] bg-[#050505] py-16 sm:py-24">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center">
+          <p class="font-script-mono text-xs font-semibold tracking-[0.26em] uppercase text-[#d4d4d4] mb-5 reveal-item">
+            SCENE 01 / INT. STUDIO
+          </p>
+          <blockquote
+            data-script-type
+            aria-label="Stories Are in Everyone's Blood."
+            class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-[-0.025em] text-white leading-tight mb-6"
+          >
+            &ldquo;Stories Are in Everyone&rsquo;s Blood.&rdquo;
+          </blockquote>
+          <p class="text-sm sm:text-base text-[#d4d4d4] max-w-2xl mx-auto leading-relaxed reveal-item">
+            Audiences ignore loud sales pitches. They remember honest stories that earn real trust.
+          </p>
+        </div>
+      </section>
+
+      <!-- 3) Continuous Film-Strip Marquee Ticker (Pauses on Hover) -->
+      <div class="marquee-wrapper border-b border-[#333333] bg-black py-4 overflow-hidden select-none" aria-label="Studio Services Ticker">
+        <div class="marquee-track font-script-mono text-xs font-semibold tracking-[0.2em] uppercase text-[#d4d4d4]">
+          <div class="flex items-center gap-8 pr-8">
+            <span>AD Films</span><span class="text-[#333333]">&bull;</span>
+            <span>Brand Films</span><span class="text-[#333333]">&bull;</span>
+            <span>Corporate Films</span><span class="text-[#333333]">&bull;</span>
+            <span>Documentaries</span><span class="text-[#333333]">&bull;</span>
+            <span>Company Documentaries</span><span class="text-[#333333]">&bull;</span>
+            <span>B2B / B2C Films</span><span class="text-[#333333]">&bull;</span>
+            <span>E-Commerce Platform Films</span><span class="text-[#333333]">&bull;</span>
+            <span class="text-white">A&ndash;Z IN-HOUSE</span><span class="text-[#333333]">&bull;</span>
+            <span class="text-white">TRUST-BUILDING STORIES</span><span class="text-[#333333]">&bull;</span>
+          </div>
+          <!-- Duplicate track for seamless infinite loop -->
+          <div class="flex items-center gap-8 pr-8" aria-hidden="true">
+            <span>AD Films</span><span class="text-[#333333]">&bull;</span>
+            <span>Brand Films</span><span class="text-[#333333]">&bull;</span>
+            <span>Corporate Films</span><span class="text-[#333333]">&bull;</span>
+            <span>Documentaries</span><span class="text-[#333333]">&bull;</span>
+            <span>Company Documentaries</span><span class="text-[#333333]">&bull;</span>
+            <span>B2B / B2C Films</span><span class="text-[#333333]">&bull;</span>
+            <span>E-Commerce Platform Films</span><span class="text-[#333333]">&bull;</span>
+            <span class="text-white">A&ndash;Z IN-HOUSE</span><span class="text-[#333333]">&bull;</span>
+            <span class="text-white">TRUST-BUILDING STORIES</span><span class="text-[#333333]">&bull;</span>
+          </div>
         </div>
       </div>
 
-      <!-- Bottom Viewfinder Label -->
-      <div class="absolute bottom-3 left-1/2 -translate-x-1/2 text-[9px] sm:text-[10px] font-mono tracking-[0.28em] uppercase text-white/60 whitespace-nowrap">
-        50mm · f/1.8 · 1/50s
+      <!-- 4) Dedicated "Why Frame In Focus" Section (All Core Brand Statements) -->
+      <section id="why-us" class="py-20 sm:py-24 border-b border-[#333333] bg-[#050505]">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+          <div class="max-w-3xl mb-14">
+            <p class="font-script-mono text-xs font-semibold tracking-[0.26em] uppercase text-[#d4d4d4] mb-3 reveal-item">Why Frame In Focus</p>
+            <h2
+              data-script-type
+              aria-label="We Don't Just Shoot Videos. We Build Brand Trust."
+              class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-[-0.025em] text-white mb-4"
+            >
+              We Don&rsquo;t Just Shoot Videos. We Build Brand Trust.
+            </h2>
+            <p class="text-[#d4d4d4] text-base leading-relaxed reveal-item">
+              Most brands chase attention and forget credibility. Here is why growing brands choose Frame In Focus Studios.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+            <!-- Point 1: The Brand Trust Gap -->
+            <article class="action-card reveal-item bg-[#0e0e0e] border border-[#333333] rounded-lg p-7">
+              <span class="block font-script-mono text-xs font-semibold tracking-[0.18em] text-[#d4d4d4] mb-4">01 &middot; THE PROBLEM</span>
+              <h3 class="text-xl font-bold text-white mb-3">Why Brands Lose Customers</h3>
+              <p class="text-sm text-[#d4d4d4] leading-relaxed">
+                It&rsquo;s brands&rsquo; own fault when they fail to build trust with their customers. Chasing short-term flashy ads creates noise&mdash;not loyalty.
+              </p>
+            </article>
+
+            <!-- Point 2: Why Frame In Focus -->
+            <article class="action-card reveal-item bg-[#0e0e0e] border border-[#333333] rounded-lg p-7">
+              <span class="block font-script-mono text-xs font-semibold tracking-[0.18em] text-[#d4d4d4] mb-4">02 &middot; OUR DIFFERENCE</span>
+              <h3 class="text-xl font-bold text-white mb-3">Only We Provide Trust-Building Stories</h3>
+              <p class="text-sm text-[#d4d4d4] leading-relaxed">
+                Every frame we direct is built around one mission: turning skeptical viewers into believers through honest, trust-building brand stories.
+              </p>
+            </article>
+
+            <!-- Point 3: A-Z In-House Production -->
+            <article class="action-card reveal-item bg-[#0e0e0e] border border-[#333333] rounded-lg p-7">
+              <span class="block font-script-mono text-xs font-semibold tracking-[0.18em] text-[#d4d4d4] mb-4">03 &middot; ZERO HEADACHE</span>
+              <h3 class="text-xl font-bold text-white mb-3">A&ndash;Z In-House Production</h3>
+              <p class="text-sm text-[#d4d4d4] leading-relaxed">
+                Stop juggling multiple production houses&mdash;it&rsquo;s a headache for brands. From concept and script to shoot, edit, color, and final delivery, we handle everything in-house.
+              </p>
+            </article>
+
+            <!-- Point 4: We Are Storytellers -->
+            <article class="action-card reveal-item bg-[#0e0e0e] border border-[#333333] rounded-lg p-7 md:col-span-1 lg:col-span-2">
+              <span class="block font-script-mono text-xs font-semibold tracking-[0.18em] text-[#d4d4d4] mb-4">04 &middot; WHO WE ARE</span>
+              <h3 class="text-xl font-bold text-white mb-3">We Are Storytellers</h3>
+              <p class="text-sm text-[#d4d4d4] leading-relaxed max-w-xl">
+                Cameras and lights are only our tools. At our core, we are storytellers obsessed with human emotion, brand truth, and cinematic clarity that moves people to act.
+              </p>
+            </article>
+
+            <!-- Point 5: Stories Are in Everyone's Blood -->
+            <article class="action-card reveal-item bg-white text-black border border-white rounded-lg p-7 flex flex-col justify-between">
+              <span class="block font-script-mono text-xs font-semibold tracking-[0.18em] text-[#333333] mb-4">05 &middot; CORE TRUTH</span>
+              <div>
+                <h3 class="text-xl font-extrabold text-black mb-2">Stories Are in Everyone&rsquo;s Blood</h3>
+                <p class="text-sm text-[#222222] leading-relaxed">
+                  That is why a great story outperforms every sales pitch ever written.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5) Services Section (All 7 Core Services) -->
+      <section id="services" class="py-20 sm:py-24 border-b border-[#333333] bg-black">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+          <div class="max-w-2xl mb-14">
+            <p class="font-script-mono text-xs font-semibold tracking-[0.26em] uppercase text-[#d4d4d4] mb-3 reveal-item">Capabilities</p>
+            <h2
+              data-script-type
+              aria-label="What We Produce"
+              class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-[-0.025em] text-white mb-3"
+            >
+              What We Produce
+            </h2>
+            <p class="text-[#d4d4d4] text-base reveal-item">
+              End-to-end A&ndash;Z production tailored for consumer brands, growing startups, e-commerce sellers, and enterprises.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            <article class="action-card reveal-item bg-[#0e0e0e] border border-[#333333] rounded-lg p-7">
+              <span class="block font-script-mono text-xs font-semibold tracking-[0.2em] text-[#d4d4d4] mb-3">01</span>
+              <h3 class="text-lg font-bold text-white mb-2">AD Films</h3>
+              <p class="text-sm text-[#d4d4d4] leading-relaxed">High-recall commercial ads built for television, digital campaigns, YouTube, and social media launches.</p>
+            </article>
+            <article class="action-card reveal-item bg-[#0e0e0e] border border-[#333333] rounded-lg p-7">
+              <span class="block font-script-mono text-xs font-semibold tracking-[0.2em] text-[#d4d4d4] mb-3">02</span>
+              <h3 class="text-lg font-bold text-white mb-2">Brand Films</h3>
+              <p class="text-sm text-[#d4d4d4] leading-relaxed">Cinematic storytelling that defines your brand&rsquo;s voice, emotion, and identity for long-term audience trust.</p>
+            </article>
+            <article class="action-card reveal-item bg-[#0e0e0e] border border-[#333333] rounded-lg p-7">
+              <span class="block font-script-mono text-xs font-semibold tracking-[0.2em] text-[#d4d4d4] mb-3">03</span>
+              <h3 class="text-lg font-bold text-white mb-2">Corporate Films</h3>
+              <p class="text-sm text-[#d4d4d4] leading-relaxed">Sharp, professional films for investor decks, trade shows, annual meets, and internal communications.</p>
+            </article>
+            <article class="action-card reveal-item bg-[#0e0e0e] border border-[#333333] rounded-lg p-7">
+              <span class="block font-script-mono text-xs font-semibold tracking-[0.2em] text-[#d4d4d4] mb-3">04</span>
+              <h3 class="text-lg font-bold text-white mb-2">Documentaries</h3>
+              <p class="text-sm text-[#d4d4d4] leading-relaxed">Authentic, research-driven documentary filmmaking capturing real people, impact, and culture.</p>
+            </article>
+            <article class="action-card reveal-item bg-[#0e0e0e] border border-[#333333] rounded-lg p-7">
+              <span class="block font-script-mono text-xs font-semibold tracking-[0.2em] text-[#d4d4d4] mb-3">05</span>
+              <h3 class="text-lg font-bold text-white mb-2">Company Documentaries</h3>
+              <p class="text-sm text-[#d4d4d4] leading-relaxed">Deep-dive films showcasing your founding story, manufacturing floors, leadership, and team culture.</p>
+            </article>
+            <article class="action-card reveal-item bg-[#0e0e0e] border border-[#333333] rounded-lg p-7">
+              <span class="block font-script-mono text-xs font-semibold tracking-[0.2em] text-[#d4d4d4] mb-3">06</span>
+              <h3 class="text-lg font-bold text-white mb-2">B2B / B2C Films</h3>
+              <p class="text-sm text-[#d4d4d4] leading-relaxed">Conversion-focused explainer, testimonial, and campaign films designed for both enterprise buyers and consumers.</p>
+            </article>
+            <article class="action-card reveal-item bg-[#0e0e0e] border border-[#333333] rounded-lg p-7 sm:col-span-2 lg:col-span-3 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div>
+                <span class="block font-script-mono text-xs font-semibold tracking-[0.2em] text-[#d4d4d4] mb-2">07</span>
+                <h3 class="text-lg font-bold text-white mb-1">E-Commerce Platform Films</h3>
+                <p class="text-sm text-[#d4d4d4] leading-relaxed max-w-2xl">Clean, crisp product demo and lifestyle videos optimized for Amazon, Flipkart, Meesho, Shopify, and D2C storefronts.</p>
+              </div>
+              <a href="#contact" class="px-5 py-2.5 border border-[#555555] text-white text-xs font-bold tracking-wider uppercase rounded-md hover:border-white hover:bg-black transition-colors shrink-0 text-center">
+                Request Quote
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6) Filterable Selected Work / Portfolio Grid -->
+      <section id="work" class="py-20 sm:py-24 border-b border-[#333333] bg-[#050505]">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+            <div class="max-w-xl">
+              <p class="font-script-mono text-xs font-semibold tracking-[0.26em] uppercase text-[#d4d4d4] mb-3 reveal-item">Portfolio</p>
+              <h2
+                data-script-type
+                aria-label="Selected Work"
+                class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-[-0.025em] text-white mb-3"
+              >
+                Selected Work
+              </h2>
+              <p class="text-[#d4d4d4] text-base reveal-item">
+                Curated film slots ready for your YouTube or Vimeo showreels&mdash;explore by category below.
+              </p>
+            </div>
+
+            <!-- Interactive Filter Tabs -->
+            <div class="flex flex-wrap gap-2" role="tablist" aria-label="Portfolio Filter">
+              <button type="button" data-filter="all" class="filter-btn px-4 py-2 text-xs font-bold tracking-wider uppercase rounded-md bg-white text-black border border-white transition-colors">All</button>
+              <button type="button" data-filter="ad-brand" class="filter-btn px-4 py-2 text-xs font-bold tracking-wider uppercase rounded-md bg-[#0e0e0e] text-[#d4d4d4] border border-[#333333] hover:border-white hover:text-white transition-colors">Ad &amp; Brand</button>
+              <button type="button" data-filter="corporate-doc" class="filter-btn px-4 py-2 text-xs font-bold tracking-wider uppercase rounded-md bg-[#0e0e0e] text-[#d4d4d4] border border-[#333333] hover:border-white hover:text-white transition-colors">Corporate &amp; Docs</button>
+              <button type="button" data-filter="ecom-b2b" class="filter-btn px-4 py-2 text-xs font-bold tracking-wider uppercase rounded-md bg-[#0e0e0e] text-[#d4d4d4] border border-[#333333] hover:border-white hover:text-white transition-colors">E-Commerce &amp; B2B</button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Card 1 -->
+            <article class="work-card action-card reveal-item bg-[#0e0e0e] border border-[#333333] rounded-lg overflow-hidden cursor-pointer group" data-category="ad-brand" data-title="Featured Commercial Campaign" data-meta="AD Film · Brand Film" data-desc="High-impact launch film crafted to spark emotional recall and build immediate brand trust.">
+              <div class="aspect-video bg-black border-b border-[#333333] flex items-center justify-center relative">
+                <div class="w-14 h-14 rounded-full border border-white/75 flex items-center justify-center group-hover:bg-white group-hover:text-black transition-colors">
+                  <svg class="w-5 h-5 translate-x-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                </div>
+                <span class="absolute top-3 left-3 font-script-mono text-[10px] font-semibold tracking-[0.18em] uppercase bg-[#0e0e0e] border border-[#333333] px-2.5 py-1 rounded text-white">Ad &amp; Brand</span>
+              </div>
+              <div class="p-5">
+                <h3 class="text-base font-bold text-white mb-1">Featured Commercial Campaign</h3>
+                <p class="text-xs text-[#d4d4d4]">AD Film &middot; Brand Film</p>
+              </div>
+            </article>
+
+            <!-- Card 2 -->
+            <article class="work-card action-card reveal-item bg-[#0e0e0e] border border-[#333333] rounded-lg overflow-hidden cursor-pointer group" data-category="corporate-doc" data-title="Company Story Documentary" data-meta="Corporate Film · Company Documentary" data-desc="Inside the people, culture, and founding vision behind a fast-growing enterprise.">
+              <div class="aspect-video bg-black border-b border-[#333333] flex items-center justify-center relative">
+                <div class="w-14 h-14 rounded-full border border-white/75 flex items-center justify-center group-hover:bg-white group-hover:text-black transition-colors">
+                  <svg class="w-5 h-5 translate-x-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                </div>
+                <span class="absolute top-3 left-3 font-script-mono text-[10px] font-semibold tracking-[0.18em] uppercase bg-[#0e0e0e] border border-[#333333] px-2.5 py-1 rounded text-white">Corporate &amp; Docs</span>
+              </div>
+              <div class="p-5">
+                <h3 class="text-base font-bold text-white mb-1">Company Story Documentary</h3>
+                <p class="text-xs text-[#d4d4d4]">Corporate Film &middot; Documentary</p>
+              </div>
+            </article>
+
+            <!-- Card 3 -->
+            <article class="work-card action-card reveal-item bg-[#0e0e0e] border border-[#333333] rounded-lg overflow-hidden cursor-pointer group" data-category="ecom-b2b" data-title="Product &amp; Marketplace Launch" data-meta="E-Commerce Film · B2B/B2C" data-desc="Crisp product demonstration film built to convert shoppers on Amazon, Flipkart, and D2C sites.">
+              <div class="aspect-video bg-black border-b border-[#333333] flex items-center justify-center relative">
+                <div class="w-14 h-14 rounded-full border border-white/75 flex items-center justify-center group-hover:bg-white group-hover:text-black transition-colors">
+                  <svg class="w-5 h-5 translate-x-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                </div>
+                <span class="absolute top-3 left-3 font-script-mono text-[10px] font-semibold tracking-[0.18em] uppercase bg-[#0e0e0e] border border-[#333333] px-2.5 py-1 rounded text-white">E-Commerce &amp; B2B</span>
+              </div>
+              <div class="p-5">
+                <h3 class="text-base font-bold text-white mb-1">Product &amp; Marketplace Launch</h3>
+                <p class="text-xs text-[#d4d4d4]">E-Commerce Film &middot; B2B/B2C</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7) 4-Step Process Strip -->
+      <section id="process" class="py-20 sm:py-24 border-b border-[#333333] bg-black">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+          <div class="max-w-xl mb-14">
+            <p class="font-script-mono text-xs font-semibold tracking-[0.26em] uppercase text-[#d4d4d4] mb-3 reveal-item">Workflow</p>
+            <h2
+              data-script-type
+              aria-label="How We Work"
+              class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-[-0.025em] text-white"
+            >
+              How We Work
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div class="reveal-item border-t border-[#333333] pt-5">
+              <span class="block font-script-mono text-xs font-semibold tracking-[0.2em] text-[#d4d4d4] mb-2">01</span>
+              <h3 class="text-lg font-bold text-white mb-2">Brief &amp; Script</h3>
+              <p class="text-sm text-[#d4d4d4] leading-relaxed">Understanding your audience, objective, and brand truth to craft a sharp creative script.</p>
+            </div>
+            <div class="reveal-item border-t border-[#333333] pt-5">
+              <span class="block font-script-mono text-xs font-semibold tracking-[0.2em] text-[#d4d4d4] mb-2">02</span>
+              <h3 class="text-lg font-bold text-white mb-2">Pre-Production</h3>
+              <p class="text-sm text-[#d4d4d4] leading-relaxed">Storyboarding, location scouting, casting, equipment planning, and shoot scheduling.</p>
+            </div>
+            <div class="reveal-item border-t border-[#333333] pt-5">
+              <span class="block font-script-mono text-xs font-semibold tracking-[0.2em] text-[#d4d4d4] mb-2">03</span>
+              <h3 class="text-lg font-bold text-white mb-2">Production</h3>
+              <p class="text-sm text-[#d4d4d4] leading-relaxed">Cinema-grade direction, lighting, camera work, and on-set sound recording&mdash;all in-house.</p>
+            </div>
+            <div class="reveal-item border-t border-[#333333] pt-5">
+              <span class="block font-script-mono text-xs font-semibold tracking-[0.2em] text-[#d4d4d4] mb-2">04</span>
+              <h3 class="text-lg font-bold text-white mb-2">Post &amp; Delivery</h3>
+              <p class="text-sm text-[#d4d4d4] leading-relaxed">Editing, color grading, sound design, and final formats tailored for web, TV, and marketplaces.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8) Contact Section & WhatsApp Inquiry Form -->
+      <section id="contact" class="py-20 sm:py-24 border-b border-[#333333] bg-[#050505]">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+          <div class="max-w-2xl mb-12">
+            <p class="font-script-mono text-xs font-semibold tracking-[0.26em] uppercase text-[#d4d4d4] mb-3 reveal-item">Contact</p>
+            <h2
+              data-script-type
+              aria-label="Let's Frame Your Next Film"
+              class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-[-0.025em] text-white mb-3"
+            >
+              Let&rsquo;s Frame Your Next Film
+            </h2>
+            <p class="text-[#d4d4d4] text-base reveal-item">
+              Reach out via WhatsApp, email, or the form below to discuss your next trust-building story.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+            <div class="lg:col-span-5 space-y-5">
+              <div class="border-b border-[#333333] pb-4">
+                <span class="block font-script-mono text-[11px] font-semibold tracking-[0.2em] uppercase text-[#d4d4d4] mb-1">Phone / WhatsApp</span>
+                <a href="tel:+919964459181" class="text-lg font-semibold text-white hover:underline">+91 99644 59181</a>
+              </div>
+              <div class="border-b border-[#333333] pb-4">
+                <span class="block font-script-mono text-[11px] font-semibold tracking-[0.2em] uppercase text-[#d4d4d4] mb-1">Email</span>
+                <a href="mailto:frameinfocusstudios@gmail.com" class="text-base font-medium text-white hover:underline break-all">frameinfocusstudios@gmail.com</a>
+              </div>
+              <div class="border-b border-[#333333] pb-4">
+                <span class="block font-script-mono text-[11px] font-semibold tracking-[0.2em] uppercase text-[#d4d4d4] mb-1">Studio Address</span>
+                <a href="https://maps.app.goo.gl/j6dXQD66MMqvZPQV8" target="_blank" rel="noopener" class="text-sm text-white hover:underline leading-relaxed block">
+                  XF3X+RH3, Ullal, Jnananjyothinagar, Srirama Layout, Jnana Ganga Nagar, Bengaluru, Karnataka 560056
+                </a>
+              </div>
+              <div class="border-b border-[#333333] pb-4">
+                <span class="block font-script-mono text-[11px] font-semibold tracking-[0.2em] uppercase text-[#d4d4d4] mb-1">Hours</span>
+                <p class="text-sm text-white">Monday &ndash; Friday: 9:00 AM &ndash; 6:00 PM (Sat&ndash;Sun Closed)</p>
+              </div>
+              <div class="pb-2">
+                <span class="block font-script-mono text-[11px] font-semibold tracking-[0.2em] uppercase text-[#d4d4d4] mb-1">Instagram</span>
+                <a href="https://www.instagram.com/frameinfocus_studios/" target="_blank" rel="noopener" class="text-sm font-semibold text-white hover:underline">@frameinfocus_studios</a>
+              </div>
+            </div>
+
+            <form onsubmit="sendToWhatsApp(event)" class="lg:col-span-7 bg-[#0e0e0e] border border-[#333333] rounded-lg p-6 sm:p-8 space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="name" class="block text-xs font-semibold text-[#d4d4d4] mb-1.5">Your Name</label>
+                  <input id="name" type="text" required placeholder="e.g. Rohan Sharma" class="w-full bg-black border border-[#333333] rounded-md px-3.5 py-2.5 text-sm text-white placeholder-[#777777] focus:outline-none focus:border-white" />
+                </div>
+                <div>
+                  <label for="company" class="block text-xs font-semibold text-[#d4d4d4] mb-1.5">Company / Brand</label>
+                  <input id="company" type="text" placeholder="Your brand name" class="w-full bg-black border border-[#333333] rounded-md px-3.5 py-2.5 text-sm text-white placeholder-[#777777] focus:outline-none focus:border-white" />
+                </div>
+              </div>
+              <div>
+                <label for="service" class="block text-xs font-semibold text-[#d4d4d4] mb-1.5">Type of Film</label>
+                <select id="service" class="w-full bg-black border border-[#333333] rounded-md px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-white">
+                  <option value="AD Film">AD Film</option>
+                  <option value="Brand Film">Brand Film</option>
+                  <option value="Corporate Film">Corporate Film</option>
+                  <option value="Documentary">Documentary</option>
+                  <option value="Company Documentary">Company Documentary</option>
+                  <option value="B2B / B2C Film">B2B / B2C Film</option>
+                  <option value="E-Commerce Platform Film">E-Commerce Platform Film</option>
+                </select>
+              </div>
+              <div>
+                <label for="message" class="block text-xs font-semibold text-[#d4d4d4] mb-1.5">Project Details</label>
+                <textarea id="message" rows="4" required placeholder="Tell us about your goal, timeline, or reference style..." class="w-full bg-black border border-[#333333] rounded-md px-3.5 py-2.5 text-sm text-white placeholder-[#777777] focus:outline-none focus:border-white"></textarea>
+              </div>
+              <button type="submit" class="w-full py-3.5 bg-white text-black text-sm font-bold tracking-wide rounded-md hover:bg-[#e5e5e5] transition-colors">
+                Send Inquiry on WhatsApp
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black py-8">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#d4d4d4]">
+        <span>&copy; 2026 Frame In Focus Studios. All rights reserved.</span>
+        <span>Bengaluru, Karnataka</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- 16:9 Film Preview Modal -->
+  <div id="videoModal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/95 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="w-full max-w-3xl bg-[#0e0e0e] border border-[#333333] rounded-lg overflow-hidden">
+      <div class="flex items-center justify-between px-5 py-3.5 border-b border-[#333333]">
+        <div>
+          <h3 id="modalTitle" class="text-base font-bold text-white">Film Title</h3>
+          <p id="modalMeta" class="text-xs text-[#d4d4d4]">Category</p>
+        </div>
+        <button type="button" id="closeModalBtn" class="px-3 py-1 text-xs font-bold uppercase tracking-wider border border-[#333333] rounded text-white hover:bg-white hover:text-black transition-colors">Close</button>
+      </div>
+      <div class="aspect-video bg-black flex flex-col items-center justify-center p-6 text-center">
+        <p class="font-script-mono text-xs font-semibold tracking-[0.2em] uppercase text-[#d4d4d4] mb-2">Showreel Embed Slot</p>
+        <p id="modalDesc" class="text-sm text-white max-w-md leading-relaxed mb-5"></p>
+        <a href="https://www.instagram.com/frameinfocus_studios/" target="_blank" rel="noopener" class="px-5 py-2.5 bg-white text-black text-xs font-bold uppercase tracking-wider rounded hover:bg-[#e5e5e5] transition-colors">
+          Watch on Instagram
+        </a>
       </div>
     </div>
   </div>
 
-  <!-- Wrapped Focus Stage -->
-  <div id="focusStage" class="focus-running">
-  <!-- 1) Sticky Navigation Header -->
-  <header class="sticky top-0 z-50 bg-black/95 backdrop-blur-md border-b border-[#333333]">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between gap-4">
-      <!-- Brand Logo Mark -->
-      <a href="#top" class="flex items-center gap-3 group" aria-label="Frame In Focus Studios Home">
-        <img src="logo.png" alt="Frame In Focus Studios Logo"
-             class="h-10 sm:h-11 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
-             onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');" />
-        <!-- Fallback inline SVG ONLY if logo.png fails to load in preview -->
-        <svg class="hidden w-9 h-9 sm:w-10 sm:h-10 shrink-0 transition-transform duration-300 group-hover:scale-105" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Frame In Focus Clapperboard F Logo">
-          <path d="M12 34 L100 12 L106 32 L18 54 Z" fill="#FFFFFF" />
-          <line x1="20" y1="36" x2="98" y2="17" stroke="#000000" stroke-width="2.5" stroke-dasharray="5 5" />
-          <rect x="14" y="54" width="22" height="54" rx="2" fill="#FFFFFF" />
-          <line x1="20" y1="60" x2="20" y2="102" stroke="#000000" stroke-width="2.5" stroke-dasharray="4 4" />
-          <rect x="34" y="54" width="44" height="20" rx="1" fill="#FFFFFF" />
-          <text x="24" y="99" fill="#000000" font-size="11" font-style="italic" font-weight="700" font-family="serif">in</text>
-        </svg>
-        <div class="flex flex-col leading-none">
-          <span class="text-xs sm:text-sm font-extrabold tracking-[0.18em] uppercase text-white">Frame In Focus</span>
-          <span class="text-[9px] sm:text-[10px] font-medium tracking-[0.32em] uppercase text-[#d4d4d4] mt-1">Studios</span>
-        </div>
-      </a>
-
-      <!-- Desktop Navigation Links -->
-      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-[#d4d4d4]" aria-label="Primary Navigation">
-        <a href="#why-us" class="hover:text-white transition-colors">Why Us</a>
-        <a href="#services" class="hover:text-white transition-colors">Services</a>
-        <a href="#work" class="hover:text-white transition-colors">Work</a>
-        <a href="#process" class="hover:text-white transition-colors">Process</a>
-        <a href="#contact" class="hover:text-white transition-colors">Contact</a>
-      </nav>
-
-      <!-- Header CTA + Mobile Menu Toggle -->
-      <div class="flex items-center gap-3">
-        <a href="https://wa.me/919964459181?text=Hi%20Frame%20In%20Focus%20Studios%2C%20I%27d%20like%20to%20book%20a%20shoot."
-           target="_blank" rel="noopener noreferrer"
-           class="px-4 py-2.5 sm:px-5 sm:py-2.5 bg-white text-[#050505] text-xs sm:text-sm font-semibold tracking-wide rounded-lg hover:bg-neutral-200 transition-colors whitespace-nowrap">
-          Book a Shoot
-        </a>
-        <button id="mobileMenuBtn" type="button" aria-label="Toggle Menu"
-                class="md:hidden p-2 rounded-lg border border-[#242424] text-white hover:bg-[#151515] transition-colors">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
-          </svg>
-        </button>
-      </div>
-    </div>
-
-    <!-- Mobile Dropdown Nav -->
-    <div id="mobileMenu" class="hidden md:hidden border-t border-[#242424] bg-[#0e0e0e] px-4 py-4 space-y-3 text-sm text-[#9e9e9e]">
-      <a href="#why-us" class="block py-1.5 hover:text-white transition-colors">Why Us</a>
-      <a href="#services" class="block py-1.5 hover:text-white transition-colors">Services</a>
-      <a href="#work" class="block py-1.5 hover:text-white transition-colors">Work</a>
-      <a href="#process" class="block py-1.5 hover:text-white transition-colors">Process</a>
-      <a href="#contact" class="block py-1.5 hover:text-white transition-colors">Contact</a>
-    </div>
-  </header>
-
-  <main id="top">
-    <!-- 2) Centered Hero Section -->
-    <section class="relative border-b border-[#333333] py-20 sm:py-28 lg:py-32 overflow-hidden">
-      <!-- Subtle Theater Spotlight Gradient -->
-      <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(255,255,255,0.07)_0%,rgba(0,0,0,0)_60%)]"></div>
-
-      <div class="relative max-w-4xl mx-auto px-4 sm:px-6 text-center">
-        <!-- Hero Logo (transparent white logo.png with inline SVG fallback if missing) -->
-        <div class="flex flex-col items-center justify-center mb-8 sm:mb-10">
-          <img src="logo.png" alt="Frame In Focus Studios Logo"
-               class="w-60 sm:w-80 md:w-96 h-auto object-contain drop-shadow-[0_0_25px_rgba(255,255,255,0.12)]"
-               onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');" />
-          <!-- Fallback inline SVG lockup ONLY if logo.png fails to load in preview -->
-          <div class="hidden flex flex-col items-center justify-center">
-            <svg class="w-36 h-28 sm:w-44 sm:h-32 mb-2 drop-shadow-[0_0_25px_rgba(255,255,255,0.12)]" viewBox="0 0 180 130" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Frame In Focus Studios Clapperboard Emblem">
-              <path d="M18 38 L142 10 L149 34 L25 62 Z" fill="#FFFFFF" />
-              <line x1="26" y1="40" x2="140" y2="15" stroke="#050505" stroke-width="3" stroke-dasharray="6 6" />
-              <rect x="18" y="60" width="26" height="58" rx="2" fill="#FFFFFF" />
-              <line x1="25" y1="67" x2="25" y2="112" stroke="#050505" stroke-width="3" stroke-dasharray="5 5" />
-              <rect x="42" y="60" width="52" height="22" rx="1" fill="#FFFFFF" />
-              <text x="30" y="109" fill="#050505" font-size="13" font-style="italic" font-weight="700" font-family="serif">in</text>
-              <text x="100" y="81" fill="#FFFFFF" font-size="22" font-weight="800" letter-spacing="2" font-family="Inter, sans-serif">RAME</text>
-              <text x="52" y="114" fill="#FFFFFF" font-size="29" font-weight="800" letter-spacing="2.5" font-family="Inter, sans-serif">OCUS</text>
-            </svg>
-        <p class="text-xs font-semibold tracking-[0.28em] uppercase text-[#d4d4d4] mb-5">
-          Bengaluru Film Production House
-        </p>
-
-        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-[-0.03em] leading-[1.06] text-white mb-6">
-          Stories Built for Brands.<br class="hidden sm:block" /> Crafted with Precision.
-        </h1>
-
-        <p class="text-base sm:text-lg font-normal text-[#d4d4d4] max-w-2xl mx-auto leading-relaxed mb-10">
-          High-impact AD films, Brand films, Corporate documentaries, B2B/B2C storytelling, and E-commerce platform videos—produced A&ndash;Z in-house.
-        </p>
-
-        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.08] text-white mb-6">
-          Stories Built for Brands.<br class="hidden sm:block" /> Crafted with Precision.
-        </h1>
-
-        <p class="text-base sm:text-lg text-[#9e9e9e] max-w-2xl mx-auto leading-relaxed mb-10">
-          From high-impact AD films and Brand films to Corporate documentaries, B2B/B2C storytelling, and E-commerce platform videos—we bring your vision into focus.
-        </p>
-
-        <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-          <a href="#contact"
-             class="w-full sm:w-auto px-7 py-3.5 bg-white text-[#050505] text-sm font-semibold tracking-wide rounded-lg hover:bg-neutral-200 transition-all">
-            Start a Project
-          </a>
-          <a href="https://www.instagram.com/frameinfocus_studios/"
-             target="_blank" rel="noopener noreferrer"
-             class="w-full sm:w-auto px-7 py-3.5 bg-transparent border border-[#3a3a3a] text-white text-sm font-semibold tracking-wide rounded-lg hover:border-white hover:bg-[#0e0e0e] transition-all inline-flex items-center justify-center gap-2">
-            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
-            </svg>
-            View Work on Instagram
-          </a>
-        </div>
-
-        <!-- Subtle Replay Focus Button -->
-        <div class="mt-8">
-          <button id="replayFocusBtn" type="button"
-                  class="inline-flex items-center gap-2 text-[11px] font-mono font-medium tracking-[0.22em] uppercase text-[#d4d4d4] hover:text-white border border-[#333333] hover:border-white bg-[#0a0a0a] px-4 py-2 rounded-full transition-all cursor-pointer">
-            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
-            </svg>
-            Replay Focus
-          </button>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3) Editorial Pull-Quote Banner -->
-    <section aria-label="Core Philosophy" class="border-b border-[#333333] bg-[#0a0a0a] py-16 sm:py-20">
-      <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center">
-        <p class="text-xs font-semibold tracking-[0.28em] uppercase text-[#d4d4d4] mb-4">Our Belief</p>
-        <blockquote class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-[-0.025em] text-white leading-tight mb-5">
-          &ldquo;Stories Are in Everyone&rsquo;s Blood.&rdquo;
-        </blockquote>
-        <p class="text-sm sm:text-base text-[#d4d4d4] max-w-2xl mx-auto leading-relaxed">
-          Audiences ignore loud sales pitches. They remember honest stories that earn trust.
-        </p>
-      </div>
-    </section>
-
-    <!-- 4) Why Frame In Focus Section (All 5 Core Brand Points) -->
-    <section id="why-us" class="py-20 sm:py-24 border-b border-[#333333]">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6">
-        <div class="max-w-2xl mb-14">
-          <p class="text-xs font-semibold tracking-[0.26em] uppercase text-[#d4d4d4] mb-3">Why Frame In Focus</p>
-          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-[-0.025em] text-white mb-4">
-            We Don&rsquo;t Just Shoot Videos.<br class="hidden sm:block" /> We Build Brand Trust.
-          </h2>
-          <p class="text-[#d4d4d4] text-base leading-relaxed">
-            Most brands chase reach and forget credibility. Here is why serious brands choose Frame In Focus Studios.
-          </p>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          <!-- Point 1: The Brand Trust Gap -->
-          <article class="bg-[#0a0a0a] border border-[#333333] rounded-xl p-7 hover:bg-[#141414] hover:border-white/60 transition-all duration-200">
-            <span class="inline-block text-[11px] font-mono font-semibold tracking-[0.2em] uppercase text-[#d4d4d4] mb-3">01 &middot; The Brand Trust Gap</span>
-            <h3 class="text-lg font-bold text-white mb-2.5 tracking-tight">Brands Fail by Chasing Ads</h3>
-            <p class="text-sm text-[#d4d4d4] leading-relaxed">
-              The real fault isn&rsquo;t the product&mdash;it&rsquo;s spending on loud ads instead of building genuine trust with customers.
-            </p>
-          </article>
-
-          <!-- Point 2: Why Frame In Focus -->
-          <article class="bg-[#0a0a0a] border border-[#333333] rounded-xl p-7 hover:bg-[#141414] hover:border-white/60 transition-all duration-200">
-            <span class="inline-block text-[11px] font-mono font-semibold tracking-[0.2em] uppercase text-[#d4d4d4] mb-3">02 &middot; Why Frame In Focus</span>
-            <h3 class="text-lg font-bold text-white mb-2.5 tracking-tight">Trust-Building Stories Only</h3>
-            <p class="text-sm text-[#d4d4d4] leading-relaxed">
-              We don&rsquo;t make filler promos. Every frame is engineered to earn customer confidence and drive long-term loyalty.
-            </p>
-          </article>
-
-          <!-- Point 3: A-Z In-House Production -->
-          <article class="bg-[#0a0a0a] border border-[#333333] rounded-xl p-7 hover:bg-[#141414] hover:border-white/60 transition-all duration-200">
-            <span class="inline-block text-[11px] font-mono font-semibold tracking-[0.2em] uppercase text-[#d4d4d4] mb-3">03 &middot; A&ndash;Z In-House</span>
-            <h3 class="text-lg font-bold text-white mb-2.5 tracking-tight">Stop Juggling Production Houses</h3>
-            <p class="text-sm text-[#d4d4d4] leading-relaxed">
-              No vendor headaches. Script, shoot, edit, color grade, sound, and final delivery happen A&ndash;Z under one roof.
-            </p>
-          </article>
-
-          <!-- Point 4: We Are Storytellers -->
-          <article class="bg-[#0a0a0a] border border-[#333333] rounded-xl p-7 hover:bg-[#141414] hover:border-white/60 transition-all duration-200 md:col-span-1 lg:col-span-1">
-            <span class="inline-block text-[11px] font-mono font-semibold tracking-[0.2em] uppercase text-[#d4d4d4] mb-3">04 &middot; Our Identity</span>
-            <h3 class="text-lg font-bold text-white mb-2.5 tracking-tight">We Are Storytellers</h3>
-            <p class="text-sm text-[#d4d4d4] leading-relaxed">
-              Gear is just the tool. We are storytellers obsessed with pacing, emotion, and human truth in every cut.
-            </p>
-          </article>
-
-          <!-- Point 5: Stories Are in Everyone's Blood -->
-          <article class="bg-[#0a0a0a] border border-[#333333] rounded-xl p-7 hover:bg-[#141414] hover:border-white/60 transition-all duration-200 md:col-span-2 lg:col-span-2 flex flex-col justify-center">
-            <span class="inline-block text-[11px] font-mono font-semibold tracking-[0.2em] uppercase text-[#d4d4d4] mb-3">05 &middot; Human Connection</span>
-            <h3 class="text-xl sm:text-2xl font-bold text-white mb-2.5 tracking-tight">&ldquo;Stories Are in Everyone&rsquo;s Blood.&rdquo;</h3>
-            <p class="text-sm sm:text-base text-[#d4d4d4] leading-relaxed max-w-2xl">
-              Storytelling is wired into how people think, feel, and buy. When your brand tells an honest story, trust follows naturally.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 5) Services Section (All 7 Core Services) -->
-    <section id="services" class="py-20 sm:py-24 border-b border-[#333333]">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6">
-        <div class="max-w-2xl mb-14">
-          <p class="text-xs font-semibold tracking-[0.26em] uppercase text-[#d4d4d4] mb-3">Capabilities</p>
-          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-[-0.025em] text-white mb-3">What We Produce</h2>
-          <p class="text-[#d4d4d4] text-base">
-            End-to-end A&ndash;Z production tailored for consumer brands, growing startups, e-commerce sellers, and enterprises.
-          </p>
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          <article class="bg-[#0a0a0a] border border-[#333333] rounded-xl p-7 hover:bg-[#141414] hover:border-white/60 transition-all duration-200">
-            <span class="block text-xs font-mono font-semibold tracking-[0.2em] text-[#d4d4d4] mb-3">01</span>
-            <h3 class="text-xl font-bold text-white mb-2 tracking-tight">AD Films</h3>
-            <p class="text-sm text-[#d4d4d4] leading-relaxed">High-recall commercial ads built for television, digital campaigns, YouTube, and social media launches.</p>
-          </article>
-          <article class="bg-[#0a0a0a] border border-[#333333] rounded-xl p-7 hover:bg-[#141414] hover:border-white/60 transition-all duration-200">
-            <span class="block text-xs font-mono font-semibold tracking-[0.2em] text-[#d4d4d4] mb-3">02</span>
-            <h3 class="text-xl font-bold text-white mb-2 tracking-tight">Brand Films</h3>
-            <p class="text-sm text-[#d4d4d4] leading-relaxed">Cinematic storytelling that defines your brand&rsquo;s voice, emotion, and identity for long-term audience trust.</p>
-          </article>
-          <article class="bg-[#0a0a0a] border border-[#333333] rounded-xl p-7 hover:bg-[#141414] hover:border-white/60 transition-all duration-200">
-            <span class="block text-xs font-mono font-semibold tracking-[0.2em] text-[#d4d4d4] mb-3">03</span>
-            <h3 class="text-xl font-bold text-white mb-2 tracking-tight">Corporate Films</h3>
-            <p class="text-sm text-[#d4d4d4] leading-relaxed">Sharp, professional films for investor decks, trade shows, annual meets, and internal communications.</p>
-          </article>
-          <article class="bg-[#0a0a0a] border border-[#333333] rounded-xl p-7 hover:bg-[#141414] hover:border-white/60 transition-all duration-200">
-            <span class="block text-xs font-mono font-semibold tracking-[0.2em] text-[#d4d4d4] mb-3">04</span>
-            <h3 class="text-xl font-bold text-white mb-2 tracking-tight">Documentaries</h3>
-            <p class="text-sm text-[#d4d4d4] leading-relaxed">Authentic, research-driven documentary filmmaking capturing real people, impact, and culture.</p>
-          </article>
-          <article class="bg-[#0a0a0a] border border-[#333333] rounded-xl p-7 hover:bg-[#141414] hover:border-white/60 transition-all duration-200">
-            <span class="block text-xs font-mono font-semibold tracking-[0.2em] text-[#d4d4d4] mb-3">05</span>
-            <h3 class="text-xl font-bold text-white mb-2 tracking-tight">Company Documentaries</h3>
-            <p class="text-sm text-[#d4d4d4] leading-relaxed">Deep-dive films showcasing your founding story, manufacturing floors, leadership, and team culture.</p>
-          </article>
-          <article class="bg-[#0a0a0a] border border-[#333333] rounded-xl p-7 hover:bg-[#141414] hover:border-white/60 transition-all duration-200">
-            <span class="block text-xs font-mono font-semibold tracking-[0.2em] text-[#d4d4d4] mb-3">06</span>
-            <h3 class="text-xl font-bold text-white mb-2 tracking-tight">B2B / B2C Films</h3>
-            <p class="text-sm text-[#d4d4d4] leading-relaxed">Conversion-focused explainer, testimonial, and campaign films designed for both enterprise buyers and consumers.</p>
-          </article>
-          <article class="bg-[#0a0a0a] border border-[#333333] rounded-xl p-7 hover:bg-[#141414] hover:border-white/60 transition-all duration-200 sm:col-span-2 lg:col-span-3">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-              <div>
-                <span class="block text-xs font-mono font-semibold tracking-[0.2em] text-[#d4d4d4] mb-2">07</span>
-                <h3 class="text-xl font-bold text-white mb-1.5 tracking-tight">E-Commerce Platform Films</h3>
-                <p class="text-sm text-[#d4d4d4] leading-relaxed max-w-2xl">Clean, crisp product demo and lifestyle videos optimized for Amazon, Flipkart, Meesho, Shopify, and D2C storefronts.</p>
-              </div>
-              <a href="#contact" class="shrink-0 inline-flex items-center justify-center px-5 py-2.5 border border-[#444444] rounded-lg text-xs font-semibold tracking-wide text-white hover:border-white hover:bg-[#141414] transition-colors">
-                Discuss a Shoot
-              </a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 6) Selected Work / Portfolio Grid with Interactive Category Filter Tabs -->
-    <section id="work" class="py-20 sm:py-24 border-b border-[#242424]">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6">
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
-          <div class="max-w-xl">
-            <p class="text-[11px] font-medium tracking-[0.26em] uppercase text-[#9e9e9e] mb-3">Portfolio</p>
-            <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-white mb-3">Selected Work</h2>
-            <p class="text-[#9e9e9e] text-base">
-              Curated film slots ready for your YouTube or Vimeo showreels—explore by category below.
-            </p>
-          </div>
-
-          <!-- Filter Tabs -->
-          <div class="flex flex-wrap gap-2" role="tablist" aria-label="Filter Portfolio">
-            <button type="button" data-filter="all"
-                    class="filter-btn active px-4 py-2 text-xs sm:text-sm font-medium rounded-lg border border-white bg-white text-[#050505] transition-all cursor-pointer">
-              All
-            </button>
-            <button type="button" data-filter="ad-brand"
-                    class="filter-btn px-4 py-2 text-xs sm:text-sm font-medium rounded-lg border border-[#242424] bg-[#0e0e0e] text-[#9e9e9e] hover:text-white hover:border-[#444] transition-all cursor-pointer">
-              Ad &amp; Brand
-            </button>
-            <button type="button" data-filter="corporate-docs"
-                    class="filter-btn px-4 py-2 text-xs sm:text-sm font-medium rounded-lg border border-[#242424] bg-[#0e0e0e] text-[#9e9e9e] hover:text-white hover:border-[#444] transition-all cursor-pointer">
-              Corporate &amp; Docs
-            </button>
-            <button type="button" data-filter="ecommerce-b2b"
-                    class="filter-btn px-4 py-2 text-xs sm:text-sm font-medium rounded-lg border border-[#242424] bg-[#0e0e0e] text-[#9e9e9e] hover:text-white hover:border-[#444] transition-all cursor-pointer">
-              E-Commerce &amp; B2B
-            </button>
-          </div>
-        </div>
-
-        <!-- Portfolio Grid -->
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="portfolioGrid">
-          <!-- Card 1 -->
-          <article class="work-card group bg-[#0e0e0e] border border-[#242424] rounded-xl overflow-hidden hover:border-[#4a4a4a] transition-all duration-200" data-category="ad-brand">
-            <div class="relative aspect-video bg-gradient-to-br from-[#1a1a1a] via-[#101010] to-[#080808] border-b border-[#242424] flex flex-col items-center justify-center p-4">
-              <div class="w-12 h-12 rounded-full border border-white/25 bg-white/5 flex items-center justify-center mb-3 group-hover:scale-110 group-hover:border-white transition-all">
-                <svg class="w-4 h-4 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-              </div>
-              <span class="text-[10px] tracking-[0.22em] uppercase text-[#9e9e9e]"></span>
-            </div>
-            <div class="p-5">
-              <h3 class="text-base font-semibold text-white mb-1">Featured Commercial Campaign</h3>
-              <p class="text-xs text-[#9e9e9e]">AD Film · Brand Film</p>
-            </div>
-          </article>
-
-          <!-- Card 2 -->
-          <article class="work-card group bg-[#0e0e0e] border border-[#242424] rounded-xl overflow-hidden hover:border-[#4a4a4a] transition-all duration-200" data-category="corporate-docs">
-            <div class="relative aspect-video bg-gradient-to-br from-[#1a1a1a] via-[#101010] to-[#080808] border-b border-[#242424] flex flex-col items-center justify-center p-4">
-              <div class="w-12 h-12 rounded-full border border-white/25 bg-white/5 flex items-center justify-center mb-3 group-hover:scale-110 group-hover:border-white transition-all">
-                <svg class="w-4 h-4 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-              </div>
-              <span class="text-[10px] tracking-[0.22em] uppercase text-[#9e9e9e]"></span>
-            </div>
-            <div class="p-5">
-              <h3 class="text-base font-semibold text-white mb-1">Company Story Documentary</h3>
-              <p class="text-xs text-[#9e9e9e]">Corporate Film · Documentary</p>
-            </div>
-          </article>
-
-          <!-- Card 3 -->
-          <article class="work-card group bg-[#0e0e0e] border border-[#242424] rounded-xl overflow-hidden hover:border-[#4a4a4a] transition-all duration-200" data-category="ecommerce-b2b">
-            <div class="relative aspect-video bg-gradient-to-br from-[#1a1a1a] via-[#101010] to-[#080808] border-b border-[#242424] flex flex-col items-center justify-center p-4">
-              <div class="w-12 h-12 rounded-full border border-white/25 bg-white/5 flex items-center justify-center mb-3 group-hover:scale-110 group-hover:border-white transition-all">
-                <svg class="w-4 h-4 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-              </div>
-              <span class="text-[10px] tracking-[0.22em] uppercase text-[#9e9e9e]"></span>
-            </div>
-            <div class="p-5">
-              <h3 class="text-base font-semibold text-white mb-1">Product &amp; Marketplace Launch</h3>
-              <p class="text-xs text-[#9e9e9e]">E-Commerce Film · B2B/B2C</p>
-            </div>
-          </article>
-
-          <!-- Card 4 -->
-          <article class="work-card group bg-[#0e0e0e] border border-[#242424] rounded-xl overflow-hidden hover:border-[#4a4a4a] transition-all duration-200" data-category="ad-brand">
-            <div class="relative aspect-video bg-gradient-to-br from-[#1a1a1a] via-[#101010] to-[#080808] border-b border-[#242424] flex flex-col items-center justify-center p-4">
-              <div class="w-12 h-12 rounded-full border border-white/25 bg-white/5 flex items-center justify-center mb-3 group-hover:scale-110 group-hover:border-white transition-all">
-                <svg class="w-4 h-4 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-              </div>
-              <span class="text-[10px] tracking-[0.22em] uppercase text-[#9e9e9e]"></span>
-            </div>
-            <div class="p-5">
-              <h3 class="text-base font-semibold text-white mb-1">D2C Lifestyle Brand Anthem</h3>
-              <p class="text-xs text-[#9e9e9e]">Brand Film · Digital Ad</p>
-            </div>
-          </article>
-
-          <!-- Card 5 -->
-          <article class="work-card group bg-[#0e0e0e] border border-[#242424] rounded-xl overflow-hidden hover:border-[#4a4a4a] transition-all duration-200" data-category="corporate-docs">
-            <div class="relative aspect-video bg-gradient-to-br from-[#1a1a1a] via-[#101010] to-[#080808] border-b border-[#242424] flex flex-col items-center justify-center p-4">
-              <div class="w-12 h-12 rounded-full border border-white/25 bg-white/5 flex items-center justify-center mb-3 group-hover:scale-110 group-hover:border-white transition-all">
-                <svg class="w-4 h-4 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-              </div>
-              <span class="text-[10px] tracking-[0.22em] uppercase text-[#9e9e9e]"></span>
-            </div>
-            <div class="p-5">
-              <h3 class="text-base font-semibold text-white mb-1">Leadership &amp; Culture Film</h3>
-              <p class="text-xs text-[#9e9e9e]">Company Documentary</p>
-            </div>
-          </article>
-
-          <!-- Card 6 -->
-          <article class="work-card group bg-[#0e0e0e] border border-[#242424] rounded-xl overflow-hidden hover:border-[#4a4a4a] transition-all duration-200" data-category="ecommerce-b2b">
-            <div class="relative aspect-video bg-gradient-to-br from-[#1a1a1a] via-[#101010] to-[#080808] border-b border-[#242424] flex flex-col items-center justify-center p-4">
-              <div class="w-12 h-12 rounded-full border border-white/25 bg-white/5 flex items-center justify-center mb-3 group-hover:scale-110 group-hover:border-white transition-all">
-                <svg class="w-4 h-4 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-              </div>
-              <span class="text-[10px] tracking-[0.22em] uppercase text-[#9e9e9e]"></span>
-            </div>
-            <div class="p-5">
-              <h3 class="text-base font-semibold text-white mb-1">Enterprise Product Explainer</h3>
-              <p class="text-xs text-[#9e9e9e]">B2B Film · Demo Video</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 5) Process Strip -->
-    <section id="process" class="py-20 sm:py-24 border-b border-[#242424]">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6">
-        <div class="max-w-xl mb-12 sm:mb-16">
-          <p class="text-[11px] font-medium tracking-[0.26em] uppercase text-[#9e9e9e] mb-3">Workflow</p>
-          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-white">How We Work</h2>
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-          <div class="border-t border-[#3a3a3a] pt-5">
-            <span class="block text-xs font-mono tracking-[0.2em] text-[#9e9e9e] mb-3">01</span>
-            <h3 class="text-lg font-semibold text-white mb-2">Brief &amp; Script</h3>
-            <p class="text-sm text-[#9e9e9e] leading-relaxed">
-              Understanding your audience, objective, and message to build a crisp creative concept and script.
-            </p>
-          </div>
-          <div class="border-t border-[#3a3a3a] pt-5">
-            <span class="block text-xs font-mono tracking-[0.2em] text-[#9e9e9e] mb-3">02</span>
-            <h3 class="text-lg font-semibold text-white mb-2">Pre-Production</h3>
-            <p class="text-sm text-[#9e9e9e] leading-relaxed">
-              Storyboarding, location scouting, casting, equipment planning, and shoot scheduling.
-            </p>
-          </div>
-          <div class="border-t border-[#3a3a3a] pt-5">
-            <span class="block text-xs font-mono tracking-[0.2em] text-[#9e9e9e] mb-3">03</span>
-            <h3 class="text-lg font-semibold text-white mb-2">Production</h3>
-            <p class="text-sm text-[#9e9e9e] leading-relaxed">
-              Cinema-grade direction, lighting, camera work, and on-set sound recording.
-            </p>
-          </div>
-          <div class="border-t border-[#3a3a3a] pt-5">
-            <span class="block text-xs font-mono tracking-[0.2em] text-[#9e9e9e] mb-3">04</span>
-            <h3 class="text-lg font-semibold text-white mb-2">Post &amp; Delivery</h3>
-            <p class="text-sm text-[#9e9e9e] leading-relaxed">
-              Editing, color grading, sound design, and final formats tailored for web, TV, and marketplaces.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 6) Contact Section -->
-    <section id="contact" class="py-20 sm:py-24 border-b border-[#242424]">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6">
-        <div class="max-w-2xl mb-12">
-          <p class="text-[11px] font-medium tracking-[0.26em] uppercase text-[#9e9e9e] mb-3">Contact</p>
-          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-white mb-3">Let's Frame Your Next Film</h2>
-          <p class="text-[#9e9e9e] text-base">
-            Reach out via WhatsApp, email, or the inquiry form below to discuss timelines and budgets.
-          </p>
-        </div>
-
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
-          <!-- Studio Contact Details -->
-          <div class="lg:col-span-5 space-y-6">
-            <div class="border-b border-[#242424] pb-5">
-              <span class="block text-[11px] tracking-[0.2em] uppercase text-[#9e9e9e] mb-1.5">Phone / WhatsApp</span>
-              <a href="tel:+919964459181" class="text-base sm:text-lg text-white hover:underline">+91 99644 59181</a>
-            </div>
-
-            <div class="border-b border-[#242424] pb-5">
-              <span class="block text-[11px] tracking-[0.2em] uppercase text-[#9e9e9e] mb-1.5">Email</span>
-              <a href="mailto:frameinfocusstudios@gmail.com" class="text-base sm:text-lg text-white hover:underline break-all">frameinfocusstudios@gmail.com</a>
-            </div>
-
-            <div class="border-b border-[#242424] pb-5">
-              <span class="block text-[11px] tracking-[0.2em] uppercase text-[#9e9e9e] mb-1.5">Studio Address</span>
-              <a href="https://maps.app.goo.gl/j6dXQD66MMqvZPQV8" target="_blank" rel="noopener noreferrer"
-                 class="text-sm sm:text-base text-white hover:underline leading-relaxed block">
-                XF3X+RH3, Ullal, Jnananjyothinagar, Srirama Layout, Jnana Ganga Nagar, Bengaluru, Karnataka 560056
-              </a>
-            </div>
-
-            <div class="border-b border-[#242424] pb-5">
-              <span class="block text-[11px] tracking-[0.2em] uppercase text-[#9e9e9e] mb-1.5">Hours</span>
-              <p class="text-sm sm:text-base text-white">Monday – Friday: 9:00 AM – 6:00 PM</p>
-              <p class="text-xs text-[#9e9e9e] mt-1">Sat–Sun Closed</p>
-            </div>
-
-            <div>
-              <span class="block text-[11px] tracking-[0.2em] uppercase text-[#9e9e9e] mb-1.5">Instagram</span>
-              <a href="https://www.instagram.com/frameinfocus_studios/" target="_blank" rel="noopener noreferrer"
-                 class="text-base text-white hover:underline inline-flex items-center gap-2">
-                @frameinfocus_studios
-                <svg class="w-3.5 h-3.5 text-[#9e9e9e]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-                </svg>
-              </a>
-            </div>
-          </div>
-
-          <!-- WhatsApp Inquiry Form -->
-          <div class="lg:col-span-7">
-            <form id="inquiryForm" class="bg-[#0e0e0e] border border-[#242424] rounded-xl p-6 sm:p-8 space-y-5">
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-                <div>
-                  <label for="name" class="block text-xs text-[#9e9e9e] mb-2">Your Name *</label>
-                  <input id="name" type="text" required placeholder="e.g. Rohan Sharma"
-                         class="w-full bg-[#050505] border border-[#242424] rounded-lg px-4 py-3 text-sm text-white placeholder-[#5a5a5a] focus:outline-none focus:border-white transition-colors" />
-                </div>
-                <div>
-                  <label for="company" class="block text-xs text-[#9e9e9e] mb-2">Company / Brand</label>
-                  <input id="company" type="text" placeholder="Your brand name"
-                         class="w-full bg-[#050505] border border-[#242424] rounded-lg px-4 py-3 text-sm text-white placeholder-[#5a5a5a] focus:outline-none focus:border-white transition-colors" />
-                </div>
-              </div>
-
-              <div>
-                <label for="service" class="block text-xs text-[#9e9e9e] mb-2">Type of Film *</label>
-                <select id="service"
-                        class="w-full bg-[#050505] border border-[#242424] rounded-lg px-4 py-3 text-sm text-white focus:outline-none focus:border-white transition-colors">
-                  <option value="AD Film">01 — AD Film</option>
-                  <option value="Brand Film">02 — Brand Film</option>
-                  <option value="Corporate Film">03 — Corporate Film</option>
-                  <option value="Documentary">04 — Documentary</option>
-                  <option value="Company Documentary">05 — Company Documentary</option>
-                  <option value="B2B / B2C Film">06 — B2B / B2C Film</option>
-                  <option value="E-Commerce Platform Film">07 — E-Commerce Platform Film</option>
-                </select>
-              </div>
-
-              <div>
-                <label for="message" class="block text-xs text-[#9e9e9e] mb-2">Project Details *</label>
-                <textarea id="message" rows="4" required placeholder="Tell us about your goal, timeline, or reference style..."
-                          class="w-full bg-[#050505] border border-[#242424] rounded-lg px-4 py-3 text-sm text-white placeholder-[#5a5a5a] focus:outline-none focus:border-white transition-colors resize-y"></textarea>
-              </div>
-
-              <button type="submit"
-                      class="w-full py-3.5 px-6 bg-white text-[#050505] text-sm font-semibold tracking-wide rounded-lg hover:bg-neutral-200 transition-colors cursor-pointer">
-                Send Inquiry on WhatsApp
-              </button>
-              <p class="text-[11px] text-center text-[#9e9e9e]">
-                Opens WhatsApp with your project brief pre-filled for instant response.
-              </p>
-            </form>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- 7) Minimal Footer -->
-  <footer class="py-10 bg-[#050505]">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#9e9e9e]">
-      <span>&copy; 2026 Frame In Focus Studios. All rights reserved.</span>
-      <div class="flex items-center gap-6">
-        <a href="https://maps.app.goo.gl/j6dXQD66MMqvZPQV8" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">Bengaluru, Karnataka</a>
-        <a href="https://www.instagram.com/frameinfocus_studios/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">Instagram</a>
-      </div>
-    </div>
-  </footer>
-  </div><!-- /focusStage -->
-
-  <!-- Interactive Scripts -->
   <script>
-    // Camera Rack-Focus Opening Effect (with zero residual blur lock)
+    const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // =========================================================================
+    // 1. Camera Rack-Focus Opening Intro & Replay
+    // =========================================================================
     const focusStage = document.getElementById('focusStage');
     const viewfinderHud = document.getElementById('viewfinderHud');
-    const afStatusText = document.getElementById('afStatusText');
-    const focusRingDot = document.getElementById('focusRingDot');
+    const focusStatusText = document.getElementById('focusStatusText');
+    const focusDot = document.getElementById('focusDot');
     const replayFocusBtn = document.getElementById('replayFocusBtn');
-    let afTimer = null;
-    let lockTimer = null;
-
-    function lockSharpText() {
-      if (!focusStage) return;
-      focusStage.classList.remove('focus-running');
-      focusStage.classList.add('focus-locked');
-      focusStage.style.filter = 'none';
-      focusStage.style.transform = 'none';
-      focusStage.style.willChange = 'auto';
-    }
+    let focusLockTimer = null;
 
     function runRackFocus() {
-      if (!focusStage || !viewfinderHud || !afStatusText) return;
-      if (afTimer) clearTimeout(afTimer);
-      if (lockTimer) clearTimeout(lockTimer);
-
-      // Reset inline & class states to re-trigger animations cleanly
-      focusStage.classList.remove('focus-running', 'focus-locked');
-      focusStage.style.filter = '';
-      focusStage.style.transform = '';
-      focusStage.style.willChange = 'filter, transform';
-      viewfinderHud.classList.remove('hud-active');
-      afStatusText.textContent = 'AF SEARCHING...';
-      if (focusRingDot) {
-        focusRingDot.classList.remove('border-white', 'scale-75');
-        focusRingDot.classList.add('border-white/60');
+      if (prefersReducedMotion) {
+        focusStage.classList.remove('focus-running');
+        focusStage.classList.add('focus-locked');
+        viewfinderHud.classList.remove('hud-active');
+        checkElementsInView();
+        return;
       }
 
-      // Force reflow so browser restarts CSS animations
-      void focusStage.offsetWidth;
-      void viewfinderHud.offsetWidth;
+      if (focusLockTimer) clearTimeout(focusLockTimer);
 
-      focusStage.classList.add('focus-running');
+      focusStage.classList.remove('focus-locked', 'focus-running');
+      void focusStage.offsetWidth; // Force reflow to restart animation cleanly
+
+      focusStatusText.textContent = 'AF SEARCHING...';
+      focusDot.classList.add('animate-pulse');
       viewfinderHud.classList.add('hud-active');
+      focusStage.classList.add('focus-running');
 
-      // Snap status label to IN FOCUS right as lens clears
-      afTimer = setTimeout(() => {
-        afStatusText.textContent = 'IN FOCUS';
-        if (focusRingDot) {
-          focusRingDot.classList.remove('border-white/60');
-          focusRingDot.classList.add('border-white', 'scale-75');
-        }
-      }, 1000);
+      setTimeout(() => {
+        focusStatusText.textContent = 'IN FOCUS';
+        focusDot.classList.remove('animate-pulse');
+      }, 980);
 
-      // Explicitly remove GPU filter/transform layer after animation finishes for native pixel sharpness
-      lockTimer = setTimeout(lockSharpText, 1450);
+      // Explicitly reset filter/transform/will-change after lock for native pixel sharpness
+      focusLockTimer = setTimeout(() => {
+        viewfinderHud.classList.remove('hud-active');
+        focusStage.classList.remove('focus-running');
+        focusStage.classList.add('focus-locked');
+        checkElementsInView();
+      }, 1520);
     }
 
-    if (focusStage) {
-      focusStage.addEventListener('animationend', (e) => {
-        if (e.animationName === 'rackFocusReveal') {
-          lockSharpText();
-        }
-      });
-    }
-
-    window.addEventListener('DOMContentLoaded', runRackFocus);
     if (replayFocusBtn) {
       replayFocusBtn.addEventListener('click', runRackFocus);
     }
 
-    // Mobile Menu Toggle
-    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
-    const mobileMenu = document.getElementById('mobileMenu');
-    if (mobileMenuBtn && mobileMenu) {
-      mobileMenuBtn.addEventListener('click', () => {
-        mobileMenu.classList.toggle('hidden');
+    // =========================================================================
+    // 2. Top Slim White Scroll Progress Bar
+    // =========================================================================
+    const scrollProgressBar = document.getElementById('scrollProgressBar');
+    function updateScrollProgress() {
+      const scrollTop = window.scrollY || document.documentElement.scrollTop;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = docHeight > 0 ? Math.min(100, (scrollTop / docHeight) * 100) : 0;
+      scrollProgressBar.style.width = progress + '%';
+    }
+
+    // =========================================================================
+    // 3. Screenplay Script Typing Effect (Zero Layout Shift)
+    //    - Full text stays in static HTML & aria-label for SEO/AI crawlers
+    //    - Invisible ghost span reserves exact height so nothing jumps
+    //    - ~65ms per character cadence with blinking cursor that fades out
+    // =========================================================================
+    const scriptTypeEls = Array.from(document.querySelectorAll('[data-script-type]'));
+    const cardRevealEls = Array.from(document.querySelectorAll('.reveal-item'));
+
+    function prepareScriptType(el) {
+      if (el.dataset.prepared === 'true') return;
+      el.dataset.prepared = 'true';
+
+      const fullText = el.textContent.replace(/\s+/g, ' ').trim();
+      if (!fullText) return;
+
+      el.dataset.fullText = fullText;
+      if (!el.getAttribute('aria-label')) {
+        el.setAttribute('aria-label', fullText);
+      }
+
+      if (prefersReducedMotion) return;
+
+      const shell = document.createElement('span');
+      shell.className = 'script-type-shell';
+
+      const ghost = document.createElement('span');
+      ghost.className = 'script-type-ghost';
+      ghost.setAttribute('aria-hidden', 'true');
+      ghost.textContent = fullText;
+
+      const active = document.createElement('span');
+      active.className = 'script-type-active';
+      active.setAttribute('aria-hidden', 'true');
+
+      const typedText = document.createElement('span');
+      typedText.className = 'script-typed-text';
+
+      const cursor = document.createElement('span');
+      cursor.className = 'script-cursor is-blinking';
+
+      active.appendChild(typedText);
+      active.appendChild(cursor);
+      shell.appendChild(ghost);
+      shell.appendChild(active);
+
+      el.textContent = '';
+      el.appendChild(shell);
+    }
+
+    function runScriptTyping(el) {
+      if (el.dataset.typed === 'true') return;
+      el.dataset.typed = 'true';
+
+      if (prefersReducedMotion) return;
+
+      const fullText = el.dataset.fullText || '';
+      const typedText = el.querySelector('.script-typed-text');
+      const cursor = el.querySelector('.script-cursor');
+      if (!typedText || !fullText) return;
+
+      let i = 0;
+      const charDelay = 65; // Crisp ~60-75ms screenplay typing cadence
+
+      function typeNext() {
+        if (i <= fullText.length) {
+          typedText.textContent = fullText.slice(0, i);
+          i++;
+          setTimeout(typeNext, charDelay);
+        } else if (cursor) {
+          // Hold blinking cursor briefly, then fade out cleanly
+          setTimeout(() => {
+            cursor.classList.remove('is-blinking');
+            cursor.classList.add('is-done');
+          }, 950);
+        }
+      }
+
+      typeNext();
+    }
+
+    function revealCardElement(el) {
+      if (el.dataset.revealed === 'true') return;
+      el.dataset.revealed = 'true';
+      el.classList.add('is-visible');
+    }
+
+    function checkElementsInView() {
+      const triggerLine = window.innerHeight * 0.94;
+
+      scriptTypeEls.forEach((el) => {
+        if (el.dataset.typed === 'true') return;
+        const rect = el.getBoundingClientRect();
+        if (rect.top < triggerLine && rect.bottom > 0) {
+          runScriptTyping(el);
+        }
       });
-      mobileMenu.querySelectorAll('a').forEach(link => {
-        link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+
+      cardRevealEls.forEach((el) => {
+        if (el.dataset.revealed === 'true') return;
+        const rect = el.getBoundingClientRect();
+        if (rect.top < triggerLine && rect.bottom > 0) {
+          revealCardElement(el);
+        }
       });
     }
 
-    // Portfolio Category Filter Tabs
-    const filterButtons = document.querySelectorAll('.filter-btn');
+    scriptTypeEls.forEach(prepareScriptType);
+
+    if (prefersReducedMotion) {
+      cardRevealEls.forEach(revealCardElement);
+    } else {
+      if ('IntersectionObserver' in window) {
+        const observerOptions = { threshold: 0.05, rootMargin: '0px 0px -10px 0px' };
+
+        const scriptObserver = new IntersectionObserver((entries, obs) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              runScriptTyping(entry.target);
+              obs.unobserve(entry.target);
+            }
+          });
+        }, observerOptions);
+
+        scriptTypeEls.forEach((el) => scriptObserver.observe(el));
+
+        const cardObserver = new IntersectionObserver((entries, obs) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              revealCardElement(entry.target);
+              obs.unobserve(entry.target);
+            }
+          });
+        }, observerOptions);
+
+        cardRevealEls.forEach((el) => cardObserver.observe(el));
+      }
+
+      // Scroll fallback for sandboxed iframes
+      let scrollTicking = false;
+      window.addEventListener('scroll', () => {
+        if (!scrollTicking) {
+          window.requestAnimationFrame(() => {
+            updateScrollProgress();
+            checkElementsInView();
+            scrollTicking = false;
+          });
+          scrollTicking = true;
+        }
+      }, { passive: true });
+    }
+
+    // =========================================================================
+    // 4. Portfolio Category Filter Tabs & 16:9 Film Preview Modal
+    // =========================================================================
+    const filterBtns = document.querySelectorAll('.filter-btn');
     const workCards = document.querySelectorAll('.work-card');
 
-    filterButtons.forEach(btn => {
+    filterBtns.forEach((btn) => {
       btn.addEventListener('click', () => {
         const filter = btn.getAttribute('data-filter');
 
-        filterButtons.forEach(b => {
-          b.classList.remove('bg-white', 'text-[#050505]', 'border-white');
-          b.classList.add('bg-[#0e0e0e]', 'text-[#9e9e9e]', 'border-[#242424]');
+        filterBtns.forEach((b) => {
+          b.classList.remove('bg-white', 'text-black', 'border-white');
+          b.classList.add('bg-[#0e0e0e]', 'text-[#d4d4d4]', 'border-[#333333]');
         });
-        btn.classList.remove('bg-[#0e0e0e]', 'text-[#9e9e9e]', 'border-[#242424]');
-        btn.classList.add('bg-white', 'text-[#050505]', 'border-white');
+        btn.classList.add('bg-white', 'text-black', 'border-white');
+        btn.classList.remove('bg-[#0e0e0e]', 'text-[#d4d4d4]', 'border-[#333333]');
 
-        workCards.forEach(card => {
-          const category = card.getAttribute('data-category');
-          if (filter === 'all' || category === filter) {
-            card.classList.remove('hidden');
+        workCards.forEach((card) => {
+          const cat = card.getAttribute('data-category');
+          if (filter === 'all' || cat === filter) {
+            card.style.display = 'block';
           } else {
-            card.classList.add('hidden');
+            card.style.display = 'none';
           }
         });
       });
     });
 
-    // Inquiry Form -> WhatsApp
-    const inquiryForm = document.getElementById('inquiryForm');
-    if (inquiryForm) {
-      inquiryForm.addEventListener('submit', (e) => {
-        e.preventDefault();
-        const name = document.getElementById('name').value.trim();
-        const company = document.getElementById('company').value.trim();
-        const service = document.getElementById('service').value;
-        const message = document.getElementById('message').value.trim();
+    const videoModal = document.getElementById('videoModal');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalMeta = document.getElementById('modalMeta');
+    const modalDesc = document.getElementById('modalDesc');
+    const closeModalBtn = document.getElementById('closeModalBtn');
 
-        const text = `Hi Frame In Focus Studios,%0A%0AName: ${encodeURIComponent(name)}%0ACompany: ${encodeURIComponent(company || '-')}%0AService: ${encodeURIComponent(service)}%0A%0ADetails:%0A${encodeURIComponent(message)}`;
-        window.open(`https://wa.me/919964459181?text=${text}`, '_blank', 'noopener,noreferrer');
+    workCards.forEach((card) => {
+      card.addEventListener('click', () => {
+        modalTitle.textContent = card.getAttribute('data-title');
+        modalMeta.textContent = card.getAttribute('data-meta');
+        modalDesc.textContent = card.getAttribute('data-desc');
+        videoModal.classList.remove('hidden');
+        videoModal.classList.add('flex');
       });
+    });
+
+    function closeModal() {
+      videoModal.classList.add('hidden');
+      videoModal.classList.remove('flex');
     }
+
+    closeModalBtn.addEventListener('click', closeModal);
+    videoModal.addEventListener('click', (e) => {
+      if (e.target === videoModal) closeModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeModal();
+    });
+
+    // =========================================================================
+    // 5. WhatsApp-Connected Inquiry Form
+    // =========================================================================
+    function sendToWhatsApp(e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const company = document.getElementById('company').value.trim();
+      const service = document.getElementById('service').value;
+      const message = document.getElementById('message').value.trim();
+      const text = `Hi Frame In Focus Studios,%0A%0AName: ${encodeURIComponent(name)}%0ACompany: ${encodeURIComponent(company || '-')}%0AService: ${encodeURIComponent(service)}%0A%0ADetails:%0A${encodeURIComponent(message)}`;
+      window.open(`https://wa.me/919964459181?text=${text}`, '_blank');
+    }
+
+    // Initialize on load
+    window.addEventListener('load', () => {
+      updateScrollProgress();
+      runRackFocus();
+      checkElementsInView();
+    });
   </script>
 </body>
 </html>
