@@ -188,6 +188,15 @@
       pointer-events: none;
       user-select: none;
       display: block;
+      white-space: pre-line;
+    }
+    .script-type-active {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      display: block;
+      white-space: pre-line;
     }
     .script-type-active {
       position: absolute;
@@ -362,7 +371,6 @@
         <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-[#d4d4d4]" aria-label="Primary">
           <a href="#why-us" class="hover:text-white transition-colors">Why Us</a>
           <a href="#services" class="hover:text-white transition-colors">Services</a>
-          <a href="#work" class="hover:text-white transition-colors">Selected Work</a>
           <a href="#process" class="hover:text-white transition-colors">Process</a>
           <a href="#contact" class="hover:text-white transition-colors">Contact</a>
         </nav>
@@ -380,19 +388,19 @@
 
     <main id="top">
 
-      <!-- 1) Hero Section -->
-      <section class="border-b border-[#333333] bg-black pt-16 pb-20 sm:pt-24 sm:pb-28">
+      <!-- 1A) Hero Division 1: Logo + Tagline Only -->
+      <section class="border-b border-[#333333] bg-black pt-24 pb-20 sm:pt-32 sm:pb-28">
         <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center">
           <!-- Hero Transparent White Logo Slot (NO inversion or blend modes) -->
           <div class="flex justify-center mb-8">
             <img
               src="logo.png"
               alt="Frame In Focus Studios Logo"
-              class="w-56 sm:w-72 h-auto object-contain"
+              class="w-60 sm:w-80 h-auto object-contain"
               onerror="this.style.display='none'; document.getElementById('heroSvgFallback').style.display='block';"
             />
             <div id="heroSvgFallback" style="display:none;" class="mx-auto">
-              <svg width="230" height="145" viewBox="0 0 260 165" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Frame In Focus Studios">
+              <svg width="240" height="152" viewBox="0 0 260 165" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Frame In Focus Studios">
                 <path d="M22 46L205 14C211 13 216 17 217 23L221 44L25 65L22 46Z" fill="#FFFFFF"/>
                 <rect x="30" y="45" width="7" height="4" transform="rotate(-10 30 45)" fill="#000000"/>
                 <rect x="46" y="42" width="7" height="4" transform="rotate(-10 46 42)" fill="#000000"/>
@@ -421,11 +429,20 @@
             </div>
           </div>
 
-          <p class="font-script-mono text-xs font-semibold tracking-[0.26em] uppercase text-[#d4d4d4] mb-4">
-            Bengaluru &middot; A&ndash;Z In-House Film Production House
+          <p class="font-script-mono text-xs sm:text-sm font-semibold tracking-[0.26em] uppercase text-[#d4d4d4]">
+            A-Z IN-HOUSE FILM PRODUCTION HOUSE
           </p>
+        </div>
+      </section>
 
-          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-[-0.03em] leading-[1.08] text-white mb-6">
+      <!-- 1B) Hero Division 2: Headline, Supporting Copy & Replay Focus Button -->
+      <section class="border-b border-[#333333] bg-[#050505] py-16 sm:py-24">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center">
+          <h1
+            data-script-type
+            aria-label="Stories Built for Brands. Crafted to Earn Trust."
+            class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-[-0.03em] leading-[1.08] text-white mb-6"
+          >
             Stories Built for Brands.<br />Crafted to Earn Trust.
           </h1>
 
@@ -433,25 +450,11 @@
             We are storytellers helping ambitious brands stop shouting ads and start building lasting customer trust&mdash;under one A&ndash;Z in-house roof.
           </p>
 
-          <div class="flex flex-wrap items-center justify-center gap-3.5">
-            <a
-              href="#contact"
-              class="px-7 py-3.5 bg-white text-black text-sm font-bold tracking-wide rounded-md hover:bg-[#e5e5e5] transition-colors"
-            >
-              Start a Project
-            </a>
-            <a
-              href="https://www.instagram.com/frameinfocus_studios/"
-              target="_blank"
-              rel="noopener"
-              class="px-7 py-3.5 bg-transparent border border-[#555555] text-white text-sm font-semibold tracking-wide rounded-md hover:border-white hover:bg-[#0e0e0e] transition-colors"
-            >
-              View Work on Instagram
-            </a>
+          <div class="flex items-center justify-center">
             <button
               type="button"
               id="replayFocusBtn"
-              class="px-5 py-3.5 bg-[#0e0e0e] border border-[#333333] text-[#d4d4d4] text-xs font-semibold tracking-[0.16em] uppercase rounded-md hover:border-white hover:text-white transition-colors"
+              class="px-6 py-3 bg-[#0e0e0e] border border-[#333333] text-[#d4d4d4] text-xs font-semibold tracking-[0.18em] uppercase rounded-md hover:border-white hover:text-white transition-colors"
             >
               Replay Focus
             </button>
@@ -524,46 +527,37 @@
             </p>
           </div>
 
-          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-            <!-- Point 1: The Brand Trust Gap -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <!-- Point 1: Our Difference -->
             <article class="action-card reveal-item bg-[#0e0e0e] border border-[#333333] rounded-lg p-7">
-              <span class="block font-script-mono text-xs font-semibold tracking-[0.18em] text-[#d4d4d4] mb-4">01 &middot; THE PROBLEM</span>
-              <h3 class="text-xl font-bold text-white mb-3">Why Brands Lose Customers</h3>
-              <p class="text-sm text-[#d4d4d4] leading-relaxed">
-                It&rsquo;s brands&rsquo; own fault when they fail to build trust with their customers. Chasing short-term flashy ads creates noise&mdash;not loyalty.
-              </p>
-            </article>
-
-            <!-- Point 2: Why Frame In Focus -->
-            <article class="action-card reveal-item bg-[#0e0e0e] border border-[#333333] rounded-lg p-7">
-              <span class="block font-script-mono text-xs font-semibold tracking-[0.18em] text-[#d4d4d4] mb-4">02 &middot; OUR DIFFERENCE</span>
+              <span class="block font-script-mono text-xs font-semibold tracking-[0.18em] text-[#d4d4d4] mb-4">01 &middot; OUR DIFFERENCE</span>
               <h3 class="text-xl font-bold text-white mb-3">Only We Provide Trust-Building Stories</h3>
               <p class="text-sm text-[#d4d4d4] leading-relaxed">
                 Every frame we direct is built around one mission: turning skeptical viewers into believers through honest, trust-building brand stories.
               </p>
             </article>
 
-            <!-- Point 3: A-Z In-House Production -->
+            <!-- Point 2: A-Z In-House Production -->
             <article class="action-card reveal-item bg-[#0e0e0e] border border-[#333333] rounded-lg p-7">
-              <span class="block font-script-mono text-xs font-semibold tracking-[0.18em] text-[#d4d4d4] mb-4">03 &middot; ZERO HEADACHE</span>
+              <span class="block font-script-mono text-xs font-semibold tracking-[0.18em] text-[#d4d4d4] mb-4">02 &middot; ZERO HEADACHE</span>
               <h3 class="text-xl font-bold text-white mb-3">A&ndash;Z In-House Production</h3>
               <p class="text-sm text-[#d4d4d4] leading-relaxed">
                 Stop juggling multiple production houses&mdash;it&rsquo;s a headache for brands. From concept and script to shoot, edit, color, and final delivery, we handle everything in-house.
               </p>
             </article>
 
-            <!-- Point 4: We Are Storytellers -->
-            <article class="action-card reveal-item bg-[#0e0e0e] border border-[#333333] rounded-lg p-7 md:col-span-1 lg:col-span-2">
-              <span class="block font-script-mono text-xs font-semibold tracking-[0.18em] text-[#d4d4d4] mb-4">04 &middot; WHO WE ARE</span>
+            <!-- Point 3: We Are Storytellers -->
+            <article class="action-card reveal-item bg-[#0e0e0e] border border-[#333333] rounded-lg p-7">
+              <span class="block font-script-mono text-xs font-semibold tracking-[0.18em] text-[#d4d4d4] mb-4">03 &middot; WHO WE ARE</span>
               <h3 class="text-xl font-bold text-white mb-3">We Are Storytellers</h3>
-              <p class="text-sm text-[#d4d4d4] leading-relaxed max-w-xl">
+              <p class="text-sm text-[#d4d4d4] leading-relaxed">
                 Cameras and lights are only our tools. At our core, we are storytellers obsessed with human emotion, brand truth, and cinematic clarity that moves people to act.
               </p>
             </article>
 
-            <!-- Point 5: Stories Are in Everyone's Blood -->
+            <!-- Point 4: Stories Are in Everyone's Blood -->
             <article class="action-card reveal-item bg-white text-black border border-white rounded-lg p-7 flex flex-col justify-between">
-              <span class="block font-script-mono text-xs font-semibold tracking-[0.18em] text-[#333333] mb-4">05 &middot; CORE TRUTH</span>
+              <span class="block font-script-mono text-xs font-semibold tracking-[0.18em] text-[#333333] mb-4">04 &middot; CORE TRUTH</span>
               <div>
                 <h3 class="text-xl font-extrabold text-black mb-2">Stories Are in Everyone&rsquo;s Blood</h3>
                 <p class="text-sm text-[#222222] leading-relaxed">
@@ -575,7 +569,7 @@
         </div>
       </section>
 
-      <!-- 5) Services Section (All 7 Core Services) -->
+      <!-- 5) Services Section (All 7 Core Services + Inline Sub Video Gallery) -->
       <section id="services" class="py-20 sm:py-24 border-b border-[#333333] bg-black">
         <div class="max-w-6xl mx-auto px-4 sm:px-6">
           <div class="max-w-2xl mb-14">
@@ -588,129 +582,110 @@
               What We Produce
             </h2>
             <p class="text-[#d4d4d4] text-base reveal-item">
-              End-to-end A&ndash;Z production tailored for consumer brands, growing startups, e-commerce sellers, and enterprises.
+              End-to-end A&ndash;Z production tailored for consumer brands, growing startups, e-commerce sellers, and enterprises. Select any category below to open its film gallery.
             </p>
           </div>
 
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-            <article class="action-card reveal-item bg-[#0e0e0e] border border-[#333333] rounded-lg p-7">
-              <span class="block font-script-mono text-xs font-semibold tracking-[0.2em] text-[#d4d4d4] mb-3">01</span>
-              <h3 class="text-lg font-bold text-white mb-2">AD Films</h3>
-              <p class="text-sm text-[#d4d4d4] leading-relaxed">High-recall commercial ads built for television, digital campaigns, YouTube, and social media launches.</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5" id="serviceCardsGrid">
+            <article role="button" tabindex="0" data-service-key="ad-films" class="service-card action-card reveal-item bg-[#0e0e0e] border border-[#333333] rounded-lg p-7 cursor-pointer flex flex-col justify-between">
+              <div>
+                <span class="block font-script-mono text-xs font-semibold tracking-[0.2em] text-[#d4d4d4] mb-3">01</span>
+                <h3 class="text-lg font-bold text-white mb-2">AD Films</h3>
+                <p class="text-sm text-[#d4d4d4] leading-relaxed">High-recall commercial ads built for television, digital campaigns, YouTube, and social media launches.</p>
+              </div>
+              <span class="service-cta mt-5 inline-flex items-center gap-1.5 font-script-mono text-[11px] font-semibold tracking-[0.16em] uppercase text-[#d4d4d4]">View Films &rarr;</span>
             </article>
-            <article class="action-card reveal-item bg-[#0e0e0e] border border-[#333333] rounded-lg p-7">
-              <span class="block font-script-mono text-xs font-semibold tracking-[0.2em] text-[#d4d4d4] mb-3">02</span>
-              <h3 class="text-lg font-bold text-white mb-2">Brand Films</h3>
-              <p class="text-sm text-[#d4d4d4] leading-relaxed">Cinematic storytelling that defines your brand&rsquo;s voice, emotion, and identity for long-term audience trust.</p>
+
+            <article role="button" tabindex="0" data-service-key="brand-films" class="service-card action-card reveal-item bg-[#0e0e0e] border border-[#333333] rounded-lg p-7 cursor-pointer flex flex-col justify-between">
+              <div>
+                <span class="block font-script-mono text-xs font-semibold tracking-[0.2em] text-[#d4d4d4] mb-3">02</span>
+                <h3 class="text-lg font-bold text-white mb-2">Brand Films</h3>
+                <p class="text-sm text-[#d4d4d4] leading-relaxed">Cinematic storytelling that defines your brand&rsquo;s voice, emotion, and identity for long-term audience trust.</p>
+              </div>
+              <span class="service-cta mt-5 inline-flex items-center gap-1.5 font-script-mono text-[11px] font-semibold tracking-[0.16em] uppercase text-[#d4d4d4]">View Films &rarr;</span>
             </article>
-            <article class="action-card reveal-item bg-[#0e0e0e] border border-[#333333] rounded-lg p-7">
-              <span class="block font-script-mono text-xs font-semibold tracking-[0.2em] text-[#d4d4d4] mb-3">03</span>
-              <h3 class="text-lg font-bold text-white mb-2">Corporate Films</h3>
-              <p class="text-sm text-[#d4d4d4] leading-relaxed">Sharp, professional films for investor decks, trade shows, annual meets, and internal communications.</p>
+
+            <article role="button" tabindex="0" data-service-key="corporate-films" class="service-card action-card reveal-item bg-[#0e0e0e] border border-[#333333] rounded-lg p-7 cursor-pointer flex flex-col justify-between">
+              <div>
+                <span class="block font-script-mono text-xs font-semibold tracking-[0.2em] text-[#d4d4d4] mb-3">03</span>
+                <h3 class="text-lg font-bold text-white mb-2">Corporate Films</h3>
+                <p class="text-sm text-[#d4d4d4] leading-relaxed">Sharp, professional films for investor decks, trade shows, annual meets, and internal communications.</p>
+              </div>
+              <span class="service-cta mt-5 inline-flex items-center gap-1.5 font-script-mono text-[11px] font-semibold tracking-[0.16em] uppercase text-[#d4d4d4]">View Films &rarr;</span>
             </article>
-            <article class="action-card reveal-item bg-[#0e0e0e] border border-[#333333] rounded-lg p-7">
-              <span class="block font-script-mono text-xs font-semibold tracking-[0.2em] text-[#d4d4d4] mb-3">04</span>
-              <h3 class="text-lg font-bold text-white mb-2">Documentaries</h3>
-              <p class="text-sm text-[#d4d4d4] leading-relaxed">Authentic, research-driven documentary filmmaking capturing real people, impact, and culture.</p>
+
+            <article role="button" tabindex="0" data-service-key="documentaries" class="service-card action-card reveal-item bg-[#0e0e0e] border border-[#333333] rounded-lg p-7 cursor-pointer flex flex-col justify-between">
+              <div>
+                <span class="block font-script-mono text-xs font-semibold tracking-[0.2em] text-[#d4d4d4] mb-3">04</span>
+                <h3 class="text-lg font-bold text-white mb-2">Documentaries</h3>
+                <p class="text-sm text-[#d4d4d4] leading-relaxed">Authentic, research-driven documentary filmmaking capturing real people, impact, and culture.</p>
+              </div>
+              <span class="service-cta mt-5 inline-flex items-center gap-1.5 font-script-mono text-[11px] font-semibold tracking-[0.16em] uppercase text-[#d4d4d4]">View Films &rarr;</span>
             </article>
-            <article class="action-card reveal-item bg-[#0e0e0e] border border-[#333333] rounded-lg p-7">
-              <span class="block font-script-mono text-xs font-semibold tracking-[0.2em] text-[#d4d4d4] mb-3">05</span>
-              <h3 class="text-lg font-bold text-white mb-2">Company Documentaries</h3>
-              <p class="text-sm text-[#d4d4d4] leading-relaxed">Deep-dive films showcasing your founding story, manufacturing floors, leadership, and team culture.</p>
+
+            <article role="button" tabindex="0" data-service-key="company-documentaries" class="service-card action-card reveal-item bg-[#0e0e0e] border border-[#333333] rounded-lg p-7 cursor-pointer flex flex-col justify-between">
+              <div>
+                <span class="block font-script-mono text-xs font-semibold tracking-[0.2em] text-[#d4d4d4] mb-3">05</span>
+                <h3 class="text-lg font-bold text-white mb-2">Company Documentaries</h3>
+                <p class="text-sm text-[#d4d4d4] leading-relaxed">Deep-dive films showcasing your founding story, manufacturing floors, leadership, and team culture.</p>
+              </div>
+              <span class="service-cta mt-5 inline-flex items-center gap-1.5 font-script-mono text-[11px] font-semibold tracking-[0.16em] uppercase text-[#d4d4d4]">View Films &rarr;</span>
             </article>
-            <article class="action-card reveal-item bg-[#0e0e0e] border border-[#333333] rounded-lg p-7">
-              <span class="block font-script-mono text-xs font-semibold tracking-[0.2em] text-[#d4d4d4] mb-3">06</span>
-              <h3 class="text-lg font-bold text-white mb-2">B2B / B2C Films</h3>
-              <p class="text-sm text-[#d4d4d4] leading-relaxed">Conversion-focused explainer, testimonial, and campaign films designed for both enterprise buyers and consumers.</p>
+
+            <article role="button" tabindex="0" data-service-key="b2b-b2c" class="service-card action-card reveal-item bg-[#0e0e0e] border border-[#333333] rounded-lg p-7 cursor-pointer flex flex-col justify-between">
+              <div>
+                <span class="block font-script-mono text-xs font-semibold tracking-[0.2em] text-[#d4d4d4] mb-3">06</span>
+                <h3 class="text-lg font-bold text-white mb-2">B2B / B2C Films</h3>
+                <p class="text-sm text-[#d4d4d4] leading-relaxed">Conversion-focused explainer, testimonial, and campaign films designed for both enterprise buyers and consumers.</p>
+              </div>
+              <span class="service-cta mt-5 inline-flex items-center gap-1.5 font-script-mono text-[11px] font-semibold tracking-[0.16em] uppercase text-[#d4d4d4]">View Films &rarr;</span>
             </article>
-            <article class="action-card reveal-item bg-[#0e0e0e] border border-[#333333] rounded-lg p-7 sm:col-span-2 lg:col-span-3 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+
+            <article role="button" tabindex="0" data-service-key="ecommerce" class="service-card action-card reveal-item bg-[#0e0e0e] border border-[#333333] rounded-lg p-7 sm:col-span-2 lg:col-span-3 flex flex-col sm:flex-row sm:items-center justify-between gap-4 cursor-pointer">
               <div>
                 <span class="block font-script-mono text-xs font-semibold tracking-[0.2em] text-[#d4d4d4] mb-2">07</span>
                 <h3 class="text-lg font-bold text-white mb-1">E-Commerce Platform Films</h3>
                 <p class="text-sm text-[#d4d4d4] leading-relaxed max-w-2xl">Clean, crisp product demo and lifestyle videos optimized for Amazon, Flipkart, Meesho, Shopify, and D2C storefronts.</p>
               </div>
-              <a href="#contact" class="px-5 py-2.5 border border-[#555555] text-white text-xs font-bold tracking-wider uppercase rounded-md hover:border-white hover:bg-black transition-colors shrink-0 text-center">
-                Request Quote
-              </a>
+              <div class="flex items-center gap-4 shrink-0">
+                <span class="service-cta font-script-mono text-[11px] font-semibold tracking-[0.16em] uppercase text-[#d4d4d4]">View Films &rarr;</span>
+                <a href="#contact" onclick="event.stopPropagation();" class="px-5 py-2.5 border border-[#555555] text-white text-xs font-bold tracking-wider uppercase rounded-md hover:border-white hover:bg-black transition-colors text-center">
+                  Request Quote
+                </a>
+              </div>
             </article>
+          </div>
+
+          <!-- Inline Sub Video Gallery Panel -->
+          <div id="subVideoGallery" class="hidden mt-10 bg-[#050505] border border-[#333333] rounded-lg p-6 sm:p-8" aria-live="polite">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-[#333333]">
+              <div>
+                <p class="font-script-mono text-[11px] font-semibold tracking-[0.24em] uppercase text-[#d4d4d4] mb-1">Sub Video Gallery</p>
+                <h3 id="galleryCategoryTitle" class="text-2xl font-extrabold text-white tracking-tight">AD Films</h3>
+              </div>
+              <button type="button" id="closeGalleryBtn" class="px-4 py-2 text-xs font-bold tracking-[0.16em] uppercase border border-[#333333] rounded-md text-[#d4d4d4] hover:border-white hover:text-white transition-colors self-start sm:self-auto">
+                Close Gallery &times;
+              </button>
+            </div>
+
+            <!-- Category Switcher Strip -->
+            <div id="gallerySwitcher" class="flex flex-wrap gap-2 py-5 border-b border-[#333333]" role="tablist" aria-label="Switch Film Category">
+              <button type="button" data-switch="ad-films" class="gallery-tab px-3.5 py-1.5 text-[11px] font-bold tracking-wider uppercase rounded-md border transition-colors">01 AD Films</button>
+              <button type="button" data-switch="brand-films" class="gallery-tab px-3.5 py-1.5 text-[11px] font-bold tracking-wider uppercase rounded-md border transition-colors">02 Brand Films</button>
+              <button type="button" data-switch="corporate-films" class="gallery-tab px-3.5 py-1.5 text-[11px] font-bold tracking-wider uppercase rounded-md border transition-colors">03 Corporate</button>
+              <button type="button" data-switch="documentaries" class="gallery-tab px-3.5 py-1.5 text-[11px] font-bold tracking-wider uppercase rounded-md border transition-colors">04 Documentaries</button>
+              <button type="button" data-switch="company-documentaries" class="gallery-tab px-3.5 py-1.5 text-[11px] font-bold tracking-wider uppercase rounded-md border transition-colors">05 Company Docs</button>
+              <button type="button" data-switch="b2b-b2c" class="gallery-tab px-3.5 py-1.5 text-[11px] font-bold tracking-wider uppercase rounded-md border transition-colors">06 B2B / B2C</button>
+              <button type="button" data-switch="ecommerce" class="gallery-tab px-3.5 py-1.5 text-[11px] font-bold tracking-wider uppercase rounded-md border transition-colors">07 E-Commerce</button>
+            </div>
+
+            <!-- 16:9 Video Grid for Selected Category -->
+            <div id="galleryVideoGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 pt-6"></div>
           </div>
         </div>
       </section>
 
-      <!-- 6) Filterable Selected Work / Portfolio Grid -->
-      <section id="work" class="py-20 sm:py-24 border-b border-[#333333] bg-[#050505]">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6">
-          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
-            <div class="max-w-xl">
-              <p class="font-script-mono text-xs font-semibold tracking-[0.26em] uppercase text-[#d4d4d4] mb-3 reveal-item">Portfolio</p>
-              <h2
-                data-script-type
-                aria-label="Selected Work"
-                class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-[-0.025em] text-white mb-3"
-              >
-                Selected Work
-              </h2>
-              <p class="text-[#d4d4d4] text-base reveal-item">
-                Curated film slots ready for your YouTube or Vimeo showreels&mdash;explore by category below.
-              </p>
-            </div>
-
-            <!-- Interactive Filter Tabs -->
-            <div class="flex flex-wrap gap-2" role="tablist" aria-label="Portfolio Filter">
-              <button type="button" data-filter="all" class="filter-btn px-4 py-2 text-xs font-bold tracking-wider uppercase rounded-md bg-white text-black border border-white transition-colors">All</button>
-              <button type="button" data-filter="ad-brand" class="filter-btn px-4 py-2 text-xs font-bold tracking-wider uppercase rounded-md bg-[#0e0e0e] text-[#d4d4d4] border border-[#333333] hover:border-white hover:text-white transition-colors">Ad &amp; Brand</button>
-              <button type="button" data-filter="corporate-doc" class="filter-btn px-4 py-2 text-xs font-bold tracking-wider uppercase rounded-md bg-[#0e0e0e] text-[#d4d4d4] border border-[#333333] hover:border-white hover:text-white transition-colors">Corporate &amp; Docs</button>
-              <button type="button" data-filter="ecom-b2b" class="filter-btn px-4 py-2 text-xs font-bold tracking-wider uppercase rounded-md bg-[#0e0e0e] text-[#d4d4d4] border border-[#333333] hover:border-white hover:text-white transition-colors">E-Commerce &amp; B2B</button>
-            </div>
-          </div>
-
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <!-- Card 1 -->
-            <article class="work-card action-card reveal-item bg-[#0e0e0e] border border-[#333333] rounded-lg overflow-hidden cursor-pointer group" data-category="ad-brand" data-title="Featured Commercial Campaign" data-meta="AD Film · Brand Film" data-desc="High-impact launch film crafted to spark emotional recall and build immediate brand trust.">
-              <div class="aspect-video bg-black border-b border-[#333333] flex items-center justify-center relative">
-                <div class="w-14 h-14 rounded-full border border-white/75 flex items-center justify-center group-hover:bg-white group-hover:text-black transition-colors">
-                  <svg class="w-5 h-5 translate-x-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-                </div>
-                <span class="absolute top-3 left-3 font-script-mono text-[10px] font-semibold tracking-[0.18em] uppercase bg-[#0e0e0e] border border-[#333333] px-2.5 py-1 rounded text-white">Ad &amp; Brand</span>
-              </div>
-              <div class="p-5">
-                <h3 class="text-base font-bold text-white mb-1">Featured Commercial Campaign</h3>
-                <p class="text-xs text-[#d4d4d4]">AD Film &middot; Brand Film</p>
-              </div>
-            </article>
-
-            <!-- Card 2 -->
-            <article class="work-card action-card reveal-item bg-[#0e0e0e] border border-[#333333] rounded-lg overflow-hidden cursor-pointer group" data-category="corporate-doc" data-title="Company Story Documentary" data-meta="Corporate Film · Company Documentary" data-desc="Inside the people, culture, and founding vision behind a fast-growing enterprise.">
-              <div class="aspect-video bg-black border-b border-[#333333] flex items-center justify-center relative">
-                <div class="w-14 h-14 rounded-full border border-white/75 flex items-center justify-center group-hover:bg-white group-hover:text-black transition-colors">
-                  <svg class="w-5 h-5 translate-x-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-                </div>
-                <span class="absolute top-3 left-3 font-script-mono text-[10px] font-semibold tracking-[0.18em] uppercase bg-[#0e0e0e] border border-[#333333] px-2.5 py-1 rounded text-white">Corporate &amp; Docs</span>
-              </div>
-              <div class="p-5">
-                <h3 class="text-base font-bold text-white mb-1">Company Story Documentary</h3>
-                <p class="text-xs text-[#d4d4d4]">Corporate Film &middot; Documentary</p>
-              </div>
-            </article>
-
-            <!-- Card 3 -->
-            <article class="work-card action-card reveal-item bg-[#0e0e0e] border border-[#333333] rounded-lg overflow-hidden cursor-pointer group" data-category="ecom-b2b" data-title="Product &amp; Marketplace Launch" data-meta="E-Commerce Film · B2B/B2C" data-desc="Crisp product demonstration film built to convert shoppers on Amazon, Flipkart, and D2C sites.">
-              <div class="aspect-video bg-black border-b border-[#333333] flex items-center justify-center relative">
-                <div class="w-14 h-14 rounded-full border border-white/75 flex items-center justify-center group-hover:bg-white group-hover:text-black transition-colors">
-                  <svg class="w-5 h-5 translate-x-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-                </div>
-                <span class="absolute top-3 left-3 font-script-mono text-[10px] font-semibold tracking-[0.18em] uppercase bg-[#0e0e0e] border border-[#333333] px-2.5 py-1 rounded text-white">E-Commerce &amp; B2B</span>
-              </div>
-              <div class="p-5">
-                <h3 class="text-base font-bold text-white mb-1">Product &amp; Marketplace Launch</h3>
-                <p class="text-xs text-[#d4d4d4]">E-Commerce Film &middot; B2B/B2C</p>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- 7) 4-Step Process Strip -->
+      <!-- 6) 4-Step Process Strip -->
       <section id="process" class="py-20 sm:py-24 border-b border-[#333333] bg-black">
         <div class="max-w-6xl mx-auto px-4 sm:px-6">
           <div class="max-w-xl mb-14">
@@ -861,7 +836,21 @@
     const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     // =========================================================================
-    // 1. Camera Rack-Focus Opening Intro & Replay
+    // 1. Top Slim White Scroll Progress Bar
+    // =========================================================================
+    const scrollProgressBar = document.getElementById('scrollProgressBar');
+    function updateScrollProgress() {
+      if (!scrollProgressBar) return;
+      const scrollTop = window.scrollY || document.documentElement.scrollTop || 0;
+      const docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      const pct = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
+      scrollProgressBar.style.width = `${pct}%`;
+    }
+    window.addEventListener('scroll', updateScrollProgress, { passive: true });
+    window.addEventListener('resize', updateScrollProgress, { passive: true });
+
+    // =========================================================================
+    // 2. Camera Rack-Focus Opening Effect & Replay Button
     // =========================================================================
     const focusStage = document.getElementById('focusStage');
     const viewfinderHud = document.getElementById('viewfinderHud');
@@ -869,234 +858,212 @@
     const focusDot = document.getElementById('focusDot');
     const replayFocusBtn = document.getElementById('replayFocusBtn');
     let focusLockTimer = null;
+    let hudHideTimer = null;
 
     function runRackFocus() {
+      if (!focusStage || !viewfinderHud) return;
       if (prefersReducedMotion) {
         focusStage.classList.remove('focus-running');
         focusStage.classList.add('focus-locked');
         viewfinderHud.classList.remove('hud-active');
-        checkElementsInView();
         return;
       }
 
-      if (focusLockTimer) clearTimeout(focusLockTimer);
+      clearTimeout(focusLockTimer);
+      clearTimeout(hudHideTimer);
 
       focusStage.classList.remove('focus-locked', 'focus-running');
-      void focusStage.offsetWidth; // Force reflow to restart animation cleanly
+      void focusStage.offsetWidth; // trigger reflow to replay animation cleanly
 
-      focusStatusText.textContent = 'AF SEARCHING...';
-      focusDot.classList.add('animate-pulse');
+      if (focusStatusText) focusStatusText.textContent = 'AF SEARCHING...';
+      if (focusDot) focusDot.classList.add('animate-pulse');
+
       viewfinderHud.classList.add('hud-active');
       focusStage.classList.add('focus-running');
 
-      setTimeout(() => {
-        focusStatusText.textContent = 'IN FOCUS';
-        focusDot.classList.remove('animate-pulse');
-      }, 980);
-
-      // Explicitly reset filter/transform/will-change after lock for native pixel sharpness
       focusLockTimer = setTimeout(() => {
-        viewfinderHud.classList.remove('hud-active');
+        if (focusStatusText) focusStatusText.textContent = 'IN FOCUS';
+        if (focusDot) focusDot.classList.remove('animate-pulse');
         focusStage.classList.remove('focus-running');
         focusStage.classList.add('focus-locked');
-        checkElementsInView();
-      }, 1520);
+      }, 1450);
+
+      hudHideTimer = setTimeout(() => {
+        viewfinderHud.classList.remove('hud-active');
+      }, 2150);
     }
 
     if (replayFocusBtn) {
-      replayFocusBtn.addEventListener('click', runRackFocus);
+      replayFocusBtn.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        runRackFocus();
+      });
     }
 
     // =========================================================================
-    // 2. Top Slim White Scroll Progress Bar
+    // 3. Screenplay Script Typing Effect & Scroll-Triggered Reveals
     // =========================================================================
-    const scrollProgressBar = document.getElementById('scrollProgressBar');
-    function updateScrollProgress() {
-      const scrollTop = window.scrollY || document.documentElement.scrollTop;
-      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-      const progress = docHeight > 0 ? Math.min(100, (scrollTop / docHeight) * 100) : 0;
-      scrollProgressBar.style.width = progress + '%';
-    }
-
-    // =========================================================================
-    // 3. Screenplay Script Typing Effect (Zero Layout Shift)
-    //    - Full text stays in static HTML & aria-label for SEO/AI crawlers
-    //    - Invisible ghost span reserves exact height so nothing jumps
-    //    - ~65ms per character cadence with blinking cursor that fades out
-    // =========================================================================
-    const scriptTypeEls = Array.from(document.querySelectorAll('[data-script-type]'));
-    const cardRevealEls = Array.from(document.querySelectorAll('.reveal-item'));
+    const scriptElements = document.querySelectorAll('[data-script-type]');
+    const revealElements = document.querySelectorAll('.reveal-item');
 
     function prepareScriptType(el) {
-      if (el.dataset.prepared === 'true') return;
-      el.dataset.prepared = 'true';
-
-      const fullText = el.textContent.replace(/\s+/g, ' ').trim();
-      if (!fullText) return;
+      if (el.dataset.scriptPrepared === 'true') return;
+      const rawHtml = el.innerHTML
+        .replace(/<br\s*\/?>/gi, '\n')
+        .replace(/\s*\n\s*/g, '\n');
+      const temp = document.createElement('div');
+      temp.innerHTML = rawHtml;
+      const fullText = (temp.textContent || '').replace(/[ \t]+/g, ' ').trim();
 
       el.dataset.fullText = fullText;
-      if (!el.getAttribute('aria-label')) {
-        el.setAttribute('aria-label', fullText);
-      }
+      el.dataset.scriptPrepared = 'true';
 
       if (prefersReducedMotion) return;
 
-      const shell = document.createElement('span');
-      shell.className = 'script-type-shell';
-
-      const ghost = document.createElement('span');
-      ghost.className = 'script-type-ghost';
-      ghost.setAttribute('aria-hidden', 'true');
-      ghost.textContent = fullText;
-
-      const active = document.createElement('span');
-      active.className = 'script-type-active';
-      active.setAttribute('aria-hidden', 'true');
-
-      const typedText = document.createElement('span');
-      typedText.className = 'script-typed-text';
-
-      const cursor = document.createElement('span');
-      cursor.className = 'script-cursor is-blinking';
-
-      active.appendChild(typedText);
-      active.appendChild(cursor);
-      shell.appendChild(ghost);
-      shell.appendChild(active);
-
-      el.textContent = '';
-      el.appendChild(shell);
+      el.innerHTML = `
+        <span class="script-type-shell">
+          <span class="script-type-ghost" aria-hidden="true"></span>
+          <span class="script-type-active" aria-hidden="true"><span class="script-typed-text"></span><span class="script-cursor is-blinking"></span></span>
+        </span>
+      `;
+      el.querySelector('.script-type-ghost').textContent = fullText;
     }
 
     function runScriptTyping(el) {
-      if (el.dataset.typed === 'true') return;
-      el.dataset.typed = 'true';
-
+      if (el.dataset.scriptStarted === 'true') return;
+      el.dataset.scriptStarted = 'true';
       if (prefersReducedMotion) return;
 
-      const fullText = el.dataset.fullText || '';
-      const typedText = el.querySelector('.script-typed-text');
+      const textTarget = el.querySelector('.script-typed-text');
       const cursor = el.querySelector('.script-cursor');
-      if (!typedText || !fullText) return;
+      const fullText = el.dataset.fullText || '';
+      if (!textTarget || !fullText) return;
 
-      let i = 0;
-      const charDelay = 65; // Crisp ~60-75ms screenplay typing cadence
+      let idx = 0;
+      const speedMs = 58;
 
       function typeNext() {
-        if (i <= fullText.length) {
-          typedText.textContent = fullText.slice(0, i);
-          i++;
-          setTimeout(typeNext, charDelay);
+        if (idx <= fullText.length) {
+          textTarget.textContent = fullText.slice(0, idx);
+          idx++;
+          setTimeout(typeNext, speedMs);
         } else if (cursor) {
-          // Hold blinking cursor briefly, then fade out cleanly
           setTimeout(() => {
             cursor.classList.remove('is-blinking');
             cursor.classList.add('is-done');
-          }, 950);
+          }, 900);
         }
       }
-
       typeNext();
     }
 
-    function revealCardElement(el) {
-      if (el.dataset.revealed === 'true') return;
-      el.dataset.revealed = 'true';
-      el.classList.add('is-visible');
-    }
+    scriptElements.forEach(prepareScriptType);
 
     function checkElementsInView() {
-      const triggerLine = window.innerHeight * 0.94;
+      const vh = window.innerHeight || document.documentElement.clientHeight || 800;
 
-      scriptTypeEls.forEach((el) => {
-        if (el.dataset.typed === 'true') return;
+      revealElements.forEach((el) => {
+        if (el.classList.contains('is-visible')) return;
         const rect = el.getBoundingClientRect();
-        if (rect.top < triggerLine && rect.bottom > 0) {
+        if (rect.top <= vh + 20) {
+          el.classList.add('is-visible');
+        }
+      });
+
+      scriptElements.forEach((el) => {
+        if (el.dataset.scriptStarted === 'true') return;
+        const rect = el.getBoundingClientRect();
+        if (rect.top <= vh * 0.96) {
           runScriptTyping(el);
         }
       });
-
-      cardRevealEls.forEach((el) => {
-        if (el.dataset.revealed === 'true') return;
-        const rect = el.getBoundingClientRect();
-        if (rect.top < triggerLine && rect.bottom > 0) {
-          revealCardElement(el);
-        }
-      });
     }
 
-    scriptTypeEls.forEach(prepareScriptType);
-
-    if (prefersReducedMotion) {
-      cardRevealEls.forEach(revealCardElement);
-    } else {
-      if ('IntersectionObserver' in window) {
-        const observerOptions = { threshold: 0.05, rootMargin: '0px 0px -10px 0px' };
-
-        const scriptObserver = new IntersectionObserver((entries, obs) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              runScriptTyping(entry.target);
-              obs.unobserve(entry.target);
-            }
-          });
-        }, observerOptions);
-
-        scriptTypeEls.forEach((el) => scriptObserver.observe(el));
-
-        const cardObserver = new IntersectionObserver((entries, obs) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              revealCardElement(entry.target);
-              obs.unobserve(entry.target);
-            }
-          });
-        }, observerOptions);
-
-        cardRevealEls.forEach((el) => cardObserver.observe(el));
-      }
-
-      // Scroll fallback for sandboxed iframes
-      let scrollTicking = false;
-      window.addEventListener('scroll', () => {
-        if (!scrollTicking) {
-          window.requestAnimationFrame(() => {
-            updateScrollProgress();
-            checkElementsInView();
-            scrollTicking = false;
-          });
-          scrollTicking = true;
-        }
-      }, { passive: true });
-    }
-
-    // =========================================================================
-    // 4. Portfolio Category Filter Tabs & 16:9 Film Preview Modal
-    // =========================================================================
-    const filterBtns = document.querySelectorAll('.filter-btn');
-    const workCards = document.querySelectorAll('.work-card');
-
-    filterBtns.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const filter = btn.getAttribute('data-filter');
-
-        filterBtns.forEach((b) => {
-          b.classList.remove('bg-white', 'text-black', 'border-white');
-          b.classList.add('bg-[#0e0e0e]', 'text-[#d4d4d4]', 'border-[#333333]');
-        });
-        btn.classList.add('bg-white', 'text-black', 'border-white');
-        btn.classList.remove('bg-[#0e0e0e]', 'text-[#d4d4d4]', 'border-[#333333]');
-
-        workCards.forEach((card) => {
-          const cat = card.getAttribute('data-category');
-          if (filter === 'all' || cat === filter) {
-            card.style.display = 'block';
-          } else {
-            card.style.display = 'none';
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          if (entry.target.classList.contains('reveal-item')) {
+            entry.target.classList.add('is-visible');
           }
+          if (entry.target.hasAttribute('data-script-type')) {
+            runScriptTyping(entry.target);
+          }
+          io.unobserve(entry.target);
         });
-      });
-    });
+      }, { threshold: 0.05, rootMargin: '0px 0px -20px 0px' });
+
+      revealElements.forEach((el) => io.observe(el));
+      scriptElements.forEach((el) => io.observe(el));
+    }
+
+    window.addEventListener('scroll', checkElementsInView, { passive: true });
+    setTimeout(checkElementsInView, 1200);
+
+    // =========================================================================
+    // 4. Capabilities Sub Video Gallery & 16:9 Film Preview Modal
+    // =========================================================================
+    const serviceGalleryData = {
+      'ad-films': {
+        title: '01 · AD Films',
+        videos: [
+          { title: 'Commercial Launch Spot', duration: '00:45', client: 'Digital & TV Campaign', desc: 'High-recall commercial ad film directed for maximum hook rate across YouTube, OTT, and broadcast television.' },
+          { title: 'Festive Brand Commercial', duration: '01:00', client: 'Consumer Brand', desc: 'Emotion-first seasonal campaign film built to drive social shares and direct store recall.' },
+          { title: 'Product Hook Teaser', duration: '00:30', client: 'Social Media Launch', desc: 'Fast-paced 30-second vertical and widescreen ad cut engineered for paid performance campaigns.' }
+        ]
+      },
+      'brand-films': {
+        title: '02 · Brand Films',
+        videos: [
+          { title: 'The Trust Manifesto', duration: '02:30', client: 'Brand Identity Film', desc: 'Flagship storytelling piece articulating why a brand exists beyond features and discounts.' },
+          { title: 'Founder Vision Reel', duration: '01:45', client: 'D2C Brand', desc: 'Cinematic portrait of leadership ethos, craft philosophy, and customer promise.' },
+          { title: 'Behind Every Promise', duration: '02:00', client: 'Retail Flagship', desc: 'Atmosphere-driven brand film uniting sound design, monochrome aesthetics, and human truth.' }
+        ]
+      },
+      'corporate-films': {
+        title: '03 · Corporate Films',
+        videos: [
+          { title: 'Enterprise Overview 2026', duration: '03:15', client: 'Investor & Trade Deck', desc: 'Sharp, authoritative overview highlighting infrastructure, scale, and global client trust.' },
+          { title: 'Annual Summit Film', duration: '02:10', client: 'Internal Comms', desc: 'High-energy recap and keynote opener produced for annual leadership conferences.' }
+        ]
+      },
+      'documentaries': {
+        title: '04 · Documentaries',
+        videos: [
+          { title: 'Voices of the Craft', duration: '08:20', client: 'Short Documentary', desc: 'Intimate observational documentary spotlighting real artisans, discipline, and heritage.' },
+          { title: 'Impact in Focus', duration: '06:40', client: 'CSR & Community', desc: 'Research-driven narrative capturing grassroots transformation and authentic human stories.' }
+        ]
+      },
+      'company-documentaries': {
+        title: '05 · Company Documentaries',
+        videos: [
+          { title: 'Inside the Floor', duration: '05:15', client: 'Manufacturing Profile', desc: 'Deep-dive factory walkthrough showing precision engineering, quality checks, and team pride.' },
+          { title: 'Built From Zero', duration: '04:50', client: 'Company Origin Story', desc: 'Candid documentary chronicling milestones, setbacks, and the people shaping the company.' }
+        ]
+      },
+      'b2b-b2c': {
+        title: '06 · B2B / B2C Films',
+        videos: [
+          { title: 'Enterprise Solution Explainer', duration: '01:50', client: 'B2B Sales Enablement', desc: 'Clear, structured visual storytelling that helps enterprise buyers grasp value in under two minutes.' },
+          { title: 'Customer Trust Story', duration: '01:30', client: 'B2C Testimonial', desc: 'Unscripted customer experience film designed to remove purchase hesitation and boost conversions.' }
+        ]
+      },
+      'ecommerce': {
+        title: '07 · E-Commerce Platform Films',
+        videos: [
+          { title: 'Amazon A+ Product Demo', duration: '00:55', client: 'Marketplace Listing', desc: 'Crisp studio lighting and clear feature callouts optimized for Amazon and Flipkart product pages.' },
+          { title: 'Lifestyle D2C Showcase', duration: '00:40', client: 'Shopify & Meesho', desc: 'Clean, conversion-ready product-in-use film crafted for modern mobile shoppers.' },
+          { title: 'Unboxing & Detail Cut', duration: '00:35', client: 'Storefront Hero', desc: 'Macro texture shots and smooth transitions elevating perceived product quality instantly.' }
+        ]
+      }
+    };
+
+    const serviceCards = document.querySelectorAll('.service-card');
+    const subVideoGallery = document.getElementById('subVideoGallery');
+    const galleryCategoryTitle = document.getElementById('galleryCategoryTitle');
+    const galleryVideoGrid = document.getElementById('galleryVideoGrid');
+    const closeGalleryBtn = document.getElementById('closeGalleryBtn');
+    const galleryTabs = document.querySelectorAll('.gallery-tab');
 
     const videoModal = document.getElementById('videoModal');
     const modalTitle = document.getElementById('modalTitle');
@@ -1104,13 +1071,98 @@
     const modalDesc = document.getElementById('modalDesc');
     const closeModalBtn = document.getElementById('closeModalBtn');
 
-    workCards.forEach((card) => {
-      card.addEventListener('click', () => {
-        modalTitle.textContent = card.getAttribute('data-title');
-        modalMeta.textContent = card.getAttribute('data-meta');
-        modalDesc.textContent = card.getAttribute('data-desc');
-        videoModal.classList.remove('hidden');
-        videoModal.classList.add('flex');
+    function openVideoModal(title, meta, desc) {
+      modalTitle.textContent = title;
+      modalMeta.textContent = meta;
+      modalDesc.textContent = desc;
+      videoModal.classList.remove('hidden');
+      videoModal.classList.add('flex');
+    }
+
+    function openServiceGallery(serviceKey, shouldScroll = false) {
+      const data = serviceGalleryData[serviceKey];
+      if (!data) return;
+
+      // Update active card border
+      serviceCards.forEach((card) => {
+        const isSelected = card.getAttribute('data-service-key') === serviceKey;
+        card.classList.toggle('border-white', isSelected);
+        card.classList.toggle('border-[#333333]', !isSelected);
+        const cta = card.querySelector('.service-cta');
+        if (cta) {
+          cta.classList.toggle('text-white', isSelected);
+          cta.classList.toggle('text-[#d4d4d4]', !isSelected);
+        }
+      });
+
+      // Update switcher tabs
+      galleryTabs.forEach((tab) => {
+        const isSelected = tab.getAttribute('data-switch') === serviceKey;
+        tab.classList.toggle('bg-white', isSelected);
+        tab.classList.toggle('text-black', isSelected);
+        tab.classList.toggle('border-white', isSelected);
+        tab.classList.toggle('bg-[#0e0e0e]', !isSelected);
+        tab.classList.toggle('text-[#d4d4d4]', !isSelected);
+        tab.classList.toggle('border-[#333333]', !isSelected);
+      });
+
+      galleryCategoryTitle.textContent = data.title;
+      galleryVideoGrid.innerHTML = '';
+
+      data.videos.forEach((vid) => {
+        const card = document.createElement('article');
+        card.className = 'action-card bg-[#0e0e0e] border border-[#333333] rounded-lg overflow-hidden cursor-pointer group';
+        card.innerHTML = `
+          <div class="aspect-video bg-black border-b border-[#333333] flex items-center justify-center relative">
+            <div class="w-12 h-12 rounded-full border border-white/75 flex items-center justify-center group-hover:bg-white group-hover:text-black transition-colors">
+              <svg class="w-4 h-4 translate-x-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            </div>
+            <span class="absolute bottom-2.5 right-2.5 font-script-mono text-[10px] font-semibold tracking-[0.14em] bg-black/90 border border-[#333333] px-2 py-0.5 rounded text-white">${vid.duration}</span>
+          </div>
+          <div class="p-4">
+            <h4 class="text-sm font-bold text-white mb-1">${vid.title}</h4>
+            <p class="text-xs text-[#d4d4d4]">${vid.client}</p>
+          </div>
+        `;
+        card.addEventListener('click', () => {
+          openVideoModal(vid.title, `${data.title} · ${vid.client} · ${vid.duration}`, vid.desc);
+        });
+        galleryVideoGrid.appendChild(card);
+      });
+
+      subVideoGallery.classList.remove('hidden');
+      if (shouldScroll) {
+        subVideoGallery.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }
+    }
+
+    serviceCards.forEach((card) => {
+      const key = card.getAttribute('data-service-key');
+      card.addEventListener('click', () => openServiceGallery(key, true));
+      card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openServiceGallery(key, true);
+        }
+      });
+    });
+
+    galleryTabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        openServiceGallery(tab.getAttribute('data-switch'), false);
+      });
+    });
+
+    closeGalleryBtn.addEventListener('click', () => {
+      subVideoGallery.classList.add('hidden');
+      serviceCards.forEach((card) => {
+        card.classList.remove('border-white');
+        card.classList.add('border-[#333333]');
+        const cta = card.querySelector('.service-cta');
+        if (cta) {
+          cta.classList.remove('text-white');
+          cta.classList.add('text-[#d4d4d4]');
+        }
       });
     });
 
